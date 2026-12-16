@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "edition": "pm",
+  "status": "success",
+  "channel": "kakao",
+  "message_format": "feed",
+  "freshness": "FRESH",
+  "sent_at_kst": "2026-12-16T13:00:03+09:00",
+  "urls": {
+    "page": "https://nh-horti.github.io/garak-fruit-brief/b/2026-12-16-pm-kewoglpyzn/index.html",
+    "poster": "https://nh-horti.github.io/garak-fruit-brief/b/2026-12-16-pm-kewoglpyzn/poster.png",
+    "card": "https://nh-horti.github.io/garak-fruit-brief/b/2026-12-16-pm-kewoglpyzn/card.png"
+  },
+  "item_count": 6,
+  "template_sha256": "53208703354dc796616fd09cd023a5ceded640eaeb9010505441c32976a9deec"
+}
