@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "edition": "am",
+  "status": "success",
+  "channel": "kakao",
+  "message_format": "feed",
+  "freshness": "FRESH",
+  "sent_at_kst": "2026-12-22T06:30:03+09:00",
+  "urls": {
+    "page": "https://nh-horti.github.io/garak-fruit-brief/b/2026-12-21-3e6o65nhtt/index.html",
+    "poster": "https://nh-horti.github.io/garak-fruit-brief/b/2026-12-21-3e6o65nhtt/poster.png",
+    "card": "https://nh-horti.github.io/garak-fruit-brief/b/2026-12-21-3e6o65nhtt/card.png"
+  },
+  "item_count": 6,
+  "template_sha256": "dc4872065f640a03454cfe89936df37fd8cd8d9792d0332245415ec17310ff9c"
+}
