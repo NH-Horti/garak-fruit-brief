@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T20:16:34.574Z",
+  "generatedAt": "2026-12-28T00:16:33.706Z",
   "targetDate": "2026-12-26",
   "weekday": "토",
   "sentOn": "2026-12-28",
@@ -6203,6 +6203,5543 @@
       }
     },
     {
+      "itemCode": "pear",
+      "nameKo": "배",
+      "leader": {
+        "code": "shingo",
+        "nameKo": "신고",
+        "share": 0.828
+      },
+      "anchor": {
+        "code": "shingo",
+        "nameKo": "신고",
+        "share": 0.941,
+        "sangLaneFound": true,
+        "since": "2026-09-28",
+        "reason": "FIRST",
+        "truncated": true,
+        "basisKg": 15,
+        "basisSource": "ITEM_BOX",
+        "event": null,
+        "pending": null
+      },
+      "iconDataUri": null,
+      "rank": 2,
+      "onPoster": true,
+      "tradeValue": 42470000,
+      "defaultBoxKg": 15,
+      "offSeason": false,
+      "variety": {
+        "code": "shingo",
+        "nameKo": "신고",
+        "share": 0.941,
+        "sangLaneFound": true
+      },
+      "volume": {
+        "tons": 11,
+        "vsPrev": {
+          "date": "2026-12-24",
+          "value": 54,
+          "pct": -79.6
+        },
+        "vsYoy": {
+          "date": "2025-12-25",
+          "tons": 44,
+          "pct": -74.8,
+          "basis": "date",
+          "daysBefore": null,
+          "share": null
+        },
+        "vsYoyChuseok": null,
+        "variety": {
+          "code": "shingo",
+          "nameKo": "신고",
+          "tons": 9.2,
+          "prevTons": 54,
+          "vsPrevPct": -83,
+          "vsYoy": {
+            "date": "2025-12-25",
+            "tons": 42.8,
+            "pct": -78.5,
+            "basis": "date",
+            "daysBefore": null,
+            "share": null
+          },
+          "vsYoyChuseok": null
+        }
+      },
+      "units": [
+        {
+          "unitTag": "15kg",
+          "unitLabel": "15kg",
+          "handover": null,
+          "kg": 15,
+          "isRep": true,
+          "isAnchor": true,
+          "qtyUnits": 579,
+          "tons": 8.7,
+          "vol": {
+            "prev": {
+              "date": "2026-12-24",
+              "tons": 52,
+              "pct": -83.3
+            },
+            "yoy": {
+              "date": "2025-12-25",
+              "tons": 36.8,
+              "pct": -76.4,
+              "basis": "date",
+              "daysBefore": null,
+              "share": 0.861
+            },
+            "yoyChuseok": null,
+            "avg5": {
+              "tons": 49.7,
+              "days": 5
+            }
+          },
+          "volMonth": {
+            "cur": [
+              {
+                "date": "2026-12-01",
+                "tons": 41.1
+              },
+              {
+                "date": "2026-12-02",
+                "tons": 48.9
+              },
+              {
+                "date": "2026-12-03",
+                "tons": 52.3
+              },
+              {
+                "date": "2026-12-04",
+                "tons": 32.6
+              },
+              {
+                "date": "2026-12-05",
+                "tons": 8.6
+              },
+              {
+                "date": "2026-12-07",
+                "tons": 79
+              },
+              {
+                "date": "2026-12-08",
+                "tons": 34.4
+              },
+              {
+                "date": "2026-12-09",
+                "tons": 56.5
+              },
+              {
+                "date": "2026-12-10",
+                "tons": 34.7
+              },
+              {
+                "date": "2026-12-11",
+                "tons": 36.8
+              },
+              {
+                "date": "2026-12-12",
+                "tons": 2.6
+              },
+              {
+                "date": "2026-12-14",
+                "tons": 100.1
+              },
+              {
+                "date": "2026-12-15",
+                "tons": 34.1
+              },
+              {
+                "date": "2026-12-16",
+                "tons": 44.2
+              },
+              {
+                "date": "2026-12-17",
+                "tons": 43.8
+              },
+              {
+                "date": "2026-12-18",
+                "tons": 33.7
+              },
+              {
+                "date": "2026-12-19",
+                "tons": 9.5
+              },
+              {
+                "date": "2026-12-21",
+                "tons": 97
+              },
+              {
+                "date": "2026-12-22",
+                "tons": 35.9
+              },
+              {
+                "date": "2026-12-23",
+                "tons": 54.2
+              },
+              {
+                "date": "2026-12-24",
+                "tons": 52
+              },
+              {
+                "date": "2026-12-25",
+                "tons": 8.7
+              }
+            ],
+            "yoy": [
+              {
+                "date": "2025-12-01",
+                "tons": 136.1
+              },
+              {
+                "date": "2025-12-02",
+                "tons": 66.1
+              },
+              {
+                "date": "2025-12-03",
+                "tons": 50.7
+              },
+              {
+                "date": "2025-12-04",
+                "tons": 43.5
+              },
+              {
+                "date": "2025-12-05",
+                "tons": 51.3
+              },
+              {
+                "date": "2025-12-06",
+                "tons": 4.5
+              },
+              {
+                "date": "2025-12-08",
+                "tons": 105.2
+              },
+              {
+                "date": "2025-12-09",
+                "tons": 43.4
+              },
+              {
+                "date": "2025-12-10",
+                "tons": 67.1
+              },
+              {
+                "date": "2025-12-11",
+                "tons": 55.4
+              },
+              {
+                "date": "2025-12-12",
+                "tons": 54.4
+              },
+              {
+                "date": "2025-12-13",
+                "tons": 0.3
+              },
+              {
+                "date": "2025-12-15",
+                "tons": 81
+              },
+              {
+                "date": "2025-12-16",
+                "tons": 37.9
+              },
+              {
+                "date": "2025-12-17",
+                "tons": 45.6
+              },
+              {
+                "date": "2025-12-18",
+                "tons": 48.4
+              },
+              {
+                "date": "2025-12-19",
+                "tons": 48.2
+              },
+              {
+                "date": "2025-12-20",
+                "tons": 6.7
+              },
+              {
+                "date": "2025-12-22",
+                "tons": 81.9
+              },
+              {
+                "date": "2025-12-23",
+                "tons": 45
+              },
+              {
+                "date": "2025-12-24",
+                "tons": 43.8
+              },
+              {
+                "date": "2025-12-25",
+                "tons": 36.8
+              }
+            ]
+          },
+          "kgShare": 0.941,
+          "sang": {
+            "date": "2026-12-25",
+            "price": 49456,
+            "key": "GARAK_SANG#V_shingo",
+            "source": "SANG"
+          },
+          "perKg": 3297,
+          "grades": {
+            "SPECIAL": {
+              "price": 78897,
+              "vsPrev": {
+                "date": "2026-12-24",
+                "value": 78959,
+                "pct": -0.1
+              },
+              "vsPrevMonth": {
+                "date": "2026-11",
+                "value": 71345,
+                "pct": 10.6
+              },
+              "vsYoy": {
+                "date": "2025-12",
+                "value": 73623,
+                "pct": 7.2
+              },
+              "vsNormal": {
+                "date": null,
+                "value": 71228,
+                "pct": 10.8,
+                "years": [
+                  2025,
+                  2023,
+                  2021
+                ]
+              },
+              "mtd": {
+                "avg": 82225,
+                "days": 21,
+                "from": "2026-12-01",
+                "to": "2026-12-25",
+                "thin": false,
+                "vsPrevMonthPct": 15.2,
+                "vsYoyPct": 11.7,
+                "vsNormalPct": 15.4,
+                "yoyToDate": {
+                  "value": 72784,
+                  "days": 21,
+                  "pct": 13
+                }
+              }
+            },
+            "HIGH": {
+              "price": 49456,
+              "vsPrev": {
+                "date": "2026-12-24",
+                "value": 51293,
+                "pct": -3.6
+              },
+              "vsPrevMonth": {
+                "date": "2026-11",
+                "value": 45682,
+                "pct": 8.3
+              },
+              "vsYoy": {
+                "date": "2025-12",
+                "value": 46727,
+                "pct": 5.8
+              },
+              "vsNormal": {
+                "date": null,
+                "value": 52798,
+                "pct": -6.3,
+                "years": [
+                  2025,
+                  2023,
+                  2021
+                ]
+              },
+              "mtd": {
+                "avg": 53163,
+                "days": 21,
+                "from": "2026-12-01",
+                "to": "2026-12-25",
+                "thin": false,
+                "vsPrevMonthPct": 16.4,
+                "vsYoyPct": 13.8,
+                "vsNormalPct": 0.7,
+                "yoyToDate": {
+                  "value": 45707,
+                  "days": 21,
+                  "pct": 16.3
+                }
+              }
+            },
+            "MID": {
+              "price": 36262,
+              "vsPrev": {
+                "date": "2026-12-24",
+                "value": 35676,
+                "pct": 1.6
+              },
+              "vsPrevMonth": {
+                "date": "2026-11",
+                "value": 32276,
+                "pct": 12.3
+              },
+              "vsYoy": {
+                "date": "2025-12",
+                "value": 32346,
+                "pct": 12.1
+              },
+              "vsNormal": {
+                "date": null,
+                "value": 39252,
+                "pct": -7.6,
+                "years": [
+                  2025,
+                  2023,
+                  2021
+                ]
+              },
+              "mtd": {
+                "avg": 34823,
+                "days": 21,
+                "from": "2026-12-01",
+                "to": "2026-12-25",
+                "thin": false,
+                "vsPrevMonthPct": 7.9,
+                "vsYoyPct": 7.7,
+                "vsNormalPct": -11.3,
+                "yoyToDate": {
+                  "value": 31202,
+                  "days": 21,
+                  "pct": 11.6
+                }
+              }
+            },
+            "LOW": {
+              "price": 24491,
+              "vsPrev": {
+                "date": "2026-12-24",
+                "value": 22593,
+                "pct": 8.4
+              },
+              "vsPrevMonth": {
+                "date": "2026-11",
+                "value": 19653,
+                "pct": 24.6
+              },
+              "vsYoy": {
+                "date": "2025-12",
+                "value": 19873,
+                "pct": 23.2
+              },
+              "vsNormal": {
+                "date": null,
+                "value": 23922,
+                "pct": 2.4,
+                "years": [
+                  2025,
+                  2024,
+                  2021
+                ]
+              },
+              "mtd": {
+                "avg": 19889,
+                "days": 21,
+                "from": "2026-12-01",
+                "to": "2026-12-25",
+                "thin": false,
+                "vsPrevMonthPct": 1.2,
+                "vsYoyPct": 0.1,
+                "vsNormalPct": -16.9,
+                "yoyToDate": {
+                  "value": 18795,
+                  "days": 21,
+                  "pct": 5.8
+                }
+              }
+            }
+          },
+          "vsPrev": {
+            "date": "2026-12-24",
+            "value": 51293,
+            "pct": -3.6
+          },
+          "vsPrevMonth": {
+            "date": "2026-11",
+            "value": 45682,
+            "pct": 8.3
+          },
+          "vsYoy": {
+            "date": "2025-12",
+            "value": 46727,
+            "pct": 5.8
+          },
+          "vsNormal": {
+            "date": null,
+            "value": 52798,
+            "pct": -6.3,
+            "years": [
+              2025,
+              2023,
+              2021
+            ]
+          },
+          "mtd": {
+            "avg": 53163,
+            "days": 21,
+            "from": "2026-12-01",
+            "to": "2026-12-25",
+            "thin": false,
+            "vsPrevMonthPct": 16.4,
+            "vsYoyPct": 13.8,
+            "vsNormalPct": 0.7,
+            "yoyToDate": {
+              "value": 45707,
+              "days": 21,
+              "pct": 16.3
+            }
+          },
+          "vsChuseok": null,
+          "origins": {
+            "date": "2026-12-25",
+            "laneAvg": 40656,
+            "origins": [
+              {
+                "rank": 1,
+                "name": "전라남도 나주시",
+                "avg": 38152
+              },
+              {
+                "rank": 2,
+                "name": "경기도 화성시",
+                "avg": 52882
+              },
+              {
+                "rank": 3,
+                "name": "충청남도 천안시",
+                "avg": 33000
+              },
+              {
+                "rank": 4,
+                "name": "경기도 이천시",
+                "avg": 44659
+              },
+              {
+                "rank": 5,
+                "name": "전라북도 전주시",
+                "avg": 35000
+              }
+            ]
+          },
+          "spark": [
+            {
+              "date": "2026-12-19",
+              "price": 56733
+            },
+            {
+              "date": "2026-12-21",
+              "price": 62362
+            },
+            {
+              "date": "2026-12-22",
+              "price": 55580
+            },
+            {
+              "date": "2026-12-23",
+              "price": 62387
+            },
+            {
+              "date": "2026-12-24",
+              "price": 51293
+            },
+            {
+              "date": "2026-12-25",
+              "price": 49456
+            }
+          ],
+          "sparkPct": -12.8,
+          "trend30": [
+            {
+              "date": "2026-11-26",
+              "price": 45408
+            },
+            {
+              "date": "2026-11-27",
+              "price": 41972
+            },
+            {
+              "date": "2026-11-28",
+              "price": 36643
+            },
+            {
+              "date": "2026-11-30",
+              "price": 51331
+            },
+            {
+              "date": "2026-12-01",
+              "price": 45621
+            },
+            {
+              "date": "2026-12-02",
+              "price": 48510
+            },
+            {
+              "date": "2026-12-03",
+              "price": 47135
+            },
+            {
+              "date": "2026-12-04",
+              "price": 44688
+            },
+            {
+              "date": "2026-12-05",
+              "price": 39358
+            },
+            {
+              "date": "2026-12-07",
+              "price": 58435
+            },
+            {
+              "date": "2026-12-08",
+              "price": 47862
+            },
+            {
+              "date": "2026-12-09",
+              "price": 49693
+            },
+            {
+              "date": "2026-12-10",
+              "price": 58228
+            },
+            {
+              "date": "2026-12-11",
+              "price": 47063
+            },
+            {
+              "date": "2026-12-12",
+              "price": null,
+              "bridge": true
+            },
+            {
+              "date": "2026-12-14",
+              "price": 62366
+            },
+            {
+              "date": "2026-12-15",
+              "price": 58824
+            },
+            {
+              "date": "2026-12-16",
+              "price": 55784
+            },
+            {
+              "date": "2026-12-17",
+              "price": 55623
+            },
+            {
+              "date": "2026-12-18",
+              "price": 59414
+            },
+            {
+              "date": "2026-12-19",
+              "price": 56733
+            },
+            {
+              "date": "2026-12-21",
+              "price": 62362
+            },
+            {
+              "date": "2026-12-22",
+              "price": 55580
+            },
+            {
+              "date": "2026-12-23",
+              "price": 62387
+            },
+            {
+              "date": "2026-12-24",
+              "price": 51293
+            },
+            {
+              "date": "2026-12-25",
+              "price": 49456
+            }
+          ],
+          "trend30Ref": {
+            "yoy": [
+              {
+                "date": "2026-11-26",
+                "price": 41437
+              },
+              {
+                "date": "2026-11-27",
+                "price": 43951
+              },
+              {
+                "date": "2026-11-28",
+                "price": 41842
+              },
+              {
+                "date": "2026-11-30",
+                "price": 38920
+              },
+              {
+                "date": "2026-12-01",
+                "price": 45912
+              },
+              {
+                "date": "2026-12-02",
+                "price": 46511
+              },
+              {
+                "date": "2026-12-03",
+                "price": 37591
+              },
+              {
+                "date": "2026-12-04",
+                "price": 45042
+              },
+              {
+                "date": "2026-12-05",
+                "price": 46051
+              },
+              {
+                "date": "2026-12-07",
+                "price": 38180
+              },
+              {
+                "date": "2026-12-08",
+                "price": 46810
+              },
+              {
+                "date": "2026-12-09",
+                "price": 47130
+              },
+              {
+                "date": "2026-12-10",
+                "price": 44477
+              },
+              {
+                "date": "2026-12-11",
+                "price": 50510
+              },
+              {
+                "date": "2026-12-12",
+                "price": 41015
+              },
+              {
+                "date": "2026-12-14",
+                "price": 46548
+              },
+              {
+                "date": "2026-12-15",
+                "price": 46548
+              },
+              {
+                "date": "2026-12-16",
+                "price": 45692
+              },
+              {
+                "date": "2026-12-17",
+                "price": 46241
+              },
+              {
+                "date": "2026-12-18",
+                "price": 45930
+              },
+              {
+                "date": "2026-12-19",
+                "price": 47757
+              },
+              {
+                "date": "2026-12-21",
+                "price": 47032
+              },
+              {
+                "date": "2026-12-22",
+                "price": 52785
+              },
+              {
+                "date": "2026-12-23",
+                "price": 45000
+              },
+              {
+                "date": "2026-12-24",
+                "price": 50867
+              },
+              {
+                "date": "2026-12-25",
+                "price": 42762
+              }
+            ],
+            "normal": [
+              {
+                "date": "2026-11-26",
+                "price": 47915
+              },
+              {
+                "date": "2026-11-27",
+                "price": 46101
+              },
+              {
+                "date": "2026-11-28",
+                "price": 46373
+              },
+              {
+                "date": "2026-11-30",
+                "price": 48578
+              },
+              {
+                "date": "2026-12-01",
+                "price": 51746
+              },
+              {
+                "date": "2026-12-02",
+                "price": 51486
+              },
+              {
+                "date": "2026-12-03",
+                "price": 49848
+              },
+              {
+                "date": "2026-12-04",
+                "price": 51175
+              },
+              {
+                "date": "2026-12-05",
+                "price": 48838
+              },
+              {
+                "date": "2026-12-07",
+                "price": 48868
+              },
+              {
+                "date": "2026-12-08",
+                "price": 51153
+              },
+              {
+                "date": "2026-12-09",
+                "price": 57904
+              },
+              {
+                "date": "2026-12-10",
+                "price": 53374
+              },
+              {
+                "date": "2026-12-11",
+                "price": 52653
+              },
+              {
+                "date": "2026-12-12",
+                "price": 47622
+              },
+              {
+                "date": "2026-12-14",
+                "price": 49593
+              },
+              {
+                "date": "2026-12-15",
+                "price": 50091
+              },
+              {
+                "date": "2026-12-16",
+                "price": 58232
+              },
+              {
+                "date": "2026-12-17",
+                "price": 55601
+              },
+              {
+                "date": "2026-12-18",
+                "price": 48787
+              },
+              {
+                "date": "2026-12-19",
+                "price": 48805
+              },
+              {
+                "date": "2026-12-21",
+                "price": 51051
+              },
+              {
+                "date": "2026-12-22",
+                "price": 52341
+              },
+              {
+                "date": "2026-12-23",
+                "price": 50415
+              },
+              {
+                "date": "2026-12-24",
+                "price": 55833
+              },
+              {
+                "date": "2026-12-25",
+                "price": 50103
+              }
+            ],
+            "basis": "cal"
+          },
+          "onPoster": true,
+          "forThreshold": false
+        },
+        {
+          "unitTag": "7.5kg",
+          "unitLabel": "7.5kg",
+          "handover": null,
+          "kg": 7.5,
+          "isRep": false,
+          "isAnchor": false,
+          "qtyUnits": 72,
+          "tons": 0.5,
+          "vol": {
+            "prev": {
+              "date": "2026-12-24",
+              "tons": 0.5,
+              "pct": 0
+            },
+            "yoy": {
+              "date": "2025-12-25",
+              "tons": 1.6,
+              "pct": -68.7,
+              "basis": "date",
+              "daysBefore": null,
+              "share": 0.038
+            },
+            "yoyChuseok": null,
+            "avg5": {
+              "tons": 0.4,
+              "days": 5
+            }
+          },
+          "volMonth": {
+            "cur": [
+              {
+                "date": "2026-12-01",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-02",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-03",
+                "tons": 0.5
+              },
+              {
+                "date": "2026-12-04",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-05",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-07",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-08",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-09",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-10",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-11",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-12",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-14",
+                "tons": 0.4
+              },
+              {
+                "date": "2026-12-15",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-16",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-17",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-18",
+                "tons": 0.5
+              },
+              {
+                "date": "2026-12-19",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-21",
+                "tons": 0.8
+              },
+              {
+                "date": "2026-12-22",
+                "tons": 0.9
+              },
+              {
+                "date": "2026-12-23",
+                "tons": 0
+              },
+              {
+                "date": "2026-12-24",
+                "tons": 0.5
+              },
+              {
+                "date": "2026-12-25",
+                "tons": 0.5
+              }
+            ],
+            "yoy": [
+              {
+                "date": "2025-12-01",
+                "tons": 0.7
+              },
+              {
+                "date": "2025-12-08",
+                "tons": 0.8
+              },
+              {
+                "date": "2025-12-15",
+                "tons": 1.6
+              },
+              {
+                "date": "2025-12-22",
+                "tons": 0.4
+              },
+              {
+                "date": "2025-12-25",
+                "tons": 1.6
+              }
+            ]
+          },
+          "kgShare": 0.059,
+          "sang": {
+            "date": "2026-12-25",
+            "price": 55000,
+            "key": "GARAK#U_7.5kg#V_shingo",
+            "source": "DATA12_AVG"
+          },
+          "perKg": 7333,
+          "grades": {},
+          "vsPrev": {
+            "date": "2026-12-24",
+            "value": 60000,
+            "pct": -8.3
+          },
+          "vsPrevMonth": {
+            "date": "2026-11",
+            "value": 36846,
+            "pct": 49.3
+          },
+          "vsYoy": {
+            "date": "2025-12",
+            "value": 42382,
+            "pct": 29.8
+          },
+          "vsNormal": {
+            "date": null,
+            "value": 41168,
+            "pct": 33.6,
+            "years": [
+              2025,
+              2023,
+              2021
+            ]
+          },
+          "mtd": {
+            "avg": 58594,
+            "days": 7,
+            "from": "2026-12-01",
+            "to": "2026-12-25",
+            "thin": false,
+            "vsPrevMonthPct": 59,
+            "vsYoyPct": 38.3,
+            "vsNormalPct": 42.3,
+            "yoyToDate": {
+              "value": 42382,
+              "days": 5,
+              "pct": 38.3
+            }
+          },
+          "vsChuseok": null,
+          "origins": {
+            "date": "2026-12-25",
+            "laneAvg": 55000,
+            "origins": [
+              {
+                "rank": 1,
+                "name": "전라남도 나주시",
+                "avg": 55000
+              }
+            ]
+          },
+          "spark": [
+            {
+              "date": "2026-12-19",
+              "price": null
+            },
+            {
+              "date": "2026-12-21",
+              "price": 65000
+            },
+            {
+              "date": "2026-12-22",
+              "price": 65158.730158730155
+            },
+            {
+              "date": "2026-12-23",
+              "price": null
+            },
+            {
+              "date": "2026-12-24",
+              "price": 60000
+            },
+            {
+              "date": "2026-12-25",
+              "price": 55000
+            }
+          ],
+          "sparkPct": -15.4,
+          "trend30": [
+            {
+              "date": "2026-11-26",
+              "price": null
+            },
+            {
+              "date": "2026-11-27",
+              "price": null
+            },
+            {
+              "date": "2026-11-28",
+              "price": null
+            },
+            {
+              "date": "2026-11-30",
+              "price": 55000
+            },
+            {
+              "date": "2026-12-01",
+              "price": null
+            },
+            {
+              "date": "2026-12-02",
+              "price": null
+            },
+            {
+              "date": "2026-12-03",
+              "price": 65000
+            },
+            {
+              "date": "2026-12-04",
+              "price": null
+            },
+            {
+              "date": "2026-12-05",
+              "price": null
+            },
+            {
+              "date": "2026-12-07",
+              "price": null
+            },
+            {
+              "date": "2026-12-08",
+              "price": null
+            },
+            {
+              "date": "2026-12-09",
+              "price": null
+            },
+            {
+              "date": "2026-12-10",
+              "price": null
+            },
+            {
+              "date": "2026-12-11",
+              "price": null
+            },
+            {
+              "date": "2026-12-12",
+              "price": null
+            },
+            {
+              "date": "2026-12-14",
+              "price": 50000
+            },
+            {
+              "date": "2026-12-15",
+              "price": null
+            },
+            {
+              "date": "2026-12-16",
+              "price": null
+            },
+            {
+              "date": "2026-12-17",
+              "price": null
+            },
+            {
+              "date": "2026-12-18",
+              "price": 50000
+            },
+            {
+              "date": "2026-12-19",
+              "price": null
+            },
+            {
+              "date": "2026-12-21",
+              "price": 65000
+            },
+            {
+              "date": "2026-12-22",
+              "price": 65158.730158730155
+            },
+            {
+              "date": "2026-12-23",
+              "price": null
+            },
+            {
+              "date": "2026-12-24",
+              "price": 60000
+            },
+            {
+              "date": "2026-12-25",
+              "price": 55000
+            }
+          ],
+          "trend30Ref": {
+            "yoy": [
+              {
+                "date": "2026-11-26",
+                "price": null
+              },
+              {
+                "date": "2026-11-27",
+                "price": null
+              },
+              {
+                "date": "2026-11-28",
+                "price": null
+              },
+              {
+                "date": "2026-11-30",
+                "price": 40787.234042553195
+              },
+              {
+                "date": "2026-12-01",
+                "price": 40787.234042553195
+              },
+              {
+                "date": "2026-12-02",
+                "price": 40787.234042553195
+              },
+              {
+                "date": "2026-12-03",
+                "price": 40787.234042553195
+              },
+              {
+                "date": "2026-12-04",
+                "price": null
+              },
+              {
+                "date": "2026-12-05",
+                "price": null
+              },
+              {
+                "date": "2026-12-07",
+                "price": 38761.46788990826
+              },
+              {
+                "date": "2026-12-08",
+                "price": 38761.46788990826
+              },
+              {
+                "date": "2026-12-09",
+                "price": 38761.46788990826
+              },
+              {
+                "date": "2026-12-10",
+                "price": 38761.46788990826
+              },
+              {
+                "date": "2026-12-11",
+                "price": null
+              },
+              {
+                "date": "2026-12-12",
+                "price": null
+              },
+              {
+                "date": "2026-12-14",
+                "price": 45359.81308411215
+              },
+              {
+                "date": "2026-12-15",
+                "price": 45359.81308411215
+              },
+              {
+                "date": "2026-12-16",
+                "price": 45359.81308411215
+              },
+              {
+                "date": "2026-12-17",
+                "price": 45359.81308411215
+              },
+              {
+                "date": "2026-12-18",
+                "price": null
+              },
+              {
+                "date": "2026-12-19",
+                "price": null
+              },
+              {
+                "date": "2026-12-21",
+                "price": 40000
+              },
+              {
+                "date": "2026-12-22",
+                "price": 40000
+              },
+              {
+                "date": "2026-12-23",
+                "price": 40000
+              },
+              {
+                "date": "2026-12-24",
+                "price": 47000
+              },
+              {
+                "date": "2026-12-25",
+                "price": 47000
+              }
+            ],
+            "normal": [
+              {
+                "date": "2026-11-26",
+                "price": null
+              },
+              {
+                "date": "2026-11-27",
+                "price": null
+              },
+              {
+                "date": "2026-11-28",
+                "price": null
+              },
+              {
+                "date": "2026-11-30",
+                "price": null
+              },
+              {
+                "date": "2026-12-01",
+                "price": 39938
+              },
+              {
+                "date": "2026-12-02",
+                "price": 51929
+              },
+              {
+                "date": "2026-12-03",
+                "price": 44831
+              },
+              {
+                "date": "2026-12-04",
+                "price": 43706
+              },
+              {
+                "date": "2026-12-05",
+                "price": 43706
+              },
+              {
+                "date": "2026-12-07",
+                "price": 42587
+              },
+              {
+                "date": "2026-12-08",
+                "price": 44198
+              },
+              {
+                "date": "2026-12-09",
+                "price": 29470
+              },
+              {
+                "date": "2026-12-10",
+                "price": 22853
+              },
+              {
+                "date": "2026-12-11",
+                "price": 28667
+              },
+              {
+                "date": "2026-12-12",
+                "price": 32333
+              },
+              {
+                "date": "2026-12-14",
+                "price": 35231
+              },
+              {
+                "date": "2026-12-15",
+                "price": 35563
+              },
+              {
+                "date": "2026-12-16",
+                "price": 42713
+              },
+              {
+                "date": "2026-12-17",
+                "price": 42713
+              },
+              {
+                "date": "2026-12-18",
+                "price": 40492
+              },
+              {
+                "date": "2026-12-19",
+                "price": 32323
+              },
+              {
+                "date": "2026-12-21",
+                "price": 41400
+              },
+              {
+                "date": "2026-12-22",
+                "price": 42302
+              },
+              {
+                "date": "2026-12-23",
+                "price": 40192
+              },
+              {
+                "date": "2026-12-24",
+                "price": 42526
+              },
+              {
+                "date": "2026-12-25",
+                "price": 47399
+              }
+            ],
+            "basis": "cal"
+          },
+          "onPoster": false,
+          "forThreshold": false
+        }
+      ],
+      "varieties": [
+        {
+          "code": "shingo",
+          "nameKo": "신고",
+          "tons": 9.2,
+          "share": 0.828,
+          "prevTons": 54,
+          "prevShare": 1,
+          "tonsPct": -83,
+          "unitLabel": "15kg",
+          "source": "SANG",
+          "sang": 49456,
+          "prevSang": 51293,
+          "sangPct": -3.6
+        }
+      ],
+      "crisis": {
+        "stage": "STABLE",
+        "direction": "FLAT",
+        "label": "안정",
+        "deviationPct": -6.2,
+        "basis": "VARIETY",
+        "basisLabel": "신고 15kg 상 기준",
+        "thresholdId": 482,
+        "unit": "원/15kg",
+        "price": 49456,
+        "priceKey": "GARAK_SANG#V_shingo",
+        "band": {
+          "criticalDown": 27458,
+          "alertDown": 34828,
+          "cautionDown": 42198,
+          "stable": 52747,
+          "cautionUp": 69026,
+          "alertUp": 85304,
+          "criticalUp": 101583
+        },
+        "prevStage": {
+          "date": "2026-12-24",
+          "stage": "STABLE",
+          "label": "안정",
+          "price": 51293
+        },
+        "reportStage": {
+          "stage": "STABLE",
+          "label": "안정",
+          "price": 49456,
+          "basisLabel": "공문 대표(신고 15kg) 기준"
+        },
+        "offSeason": false,
+        "local": null,
+        "streak": {
+          "days": 16,
+          "since": "2026-12-07",
+          "from": {
+            "stage": "CAUTION",
+            "label": "주의 ↓",
+            "date": "2026-12-05"
+          },
+          "capped": false,
+          "scope": "ALL",
+          "history": [
+            {
+              "stage": "CAUTION",
+              "direction": "UP",
+              "label": "주의 ↑",
+              "from": "2026-09-28",
+              "to": "2026-09-28",
+              "days": 1,
+              "truncated": false
+            },
+            {
+              "stage": "STABLE",
+              "direction": "FLAT",
+              "label": "안정",
+              "from": "2026-09-29",
+              "to": "2026-10-02",
+              "days": 4,
+              "truncated": false
+            },
+            {
+              "stage": "CAUTION",
+              "direction": "DOWN",
+              "label": "주의 ↓",
+              "from": "2026-10-03",
+              "to": "2026-10-03",
+              "days": 1,
+              "truncated": false
+            },
+            {
+              "stage": "STABLE",
+              "direction": "FLAT",
+              "label": "안정",
+              "from": "2026-10-05",
+              "to": "2026-10-05",
+              "days": 1,
+              "truncated": false
+            },
+            {
+              "stage": "CAUTION",
+              "direction": "DOWN",
+              "label": "주의 ↓",
+              "from": "2026-10-06",
+              "to": "2026-10-08",
+              "days": 3,
+              "truncated": false
+            },
+            {
+              "stage": "STABLE",
+              "direction": "FLAT",
+              "label": "안정",
+              "from": "2026-10-09",
+              "to": "2026-10-09",
+              "days": 1,
+              "truncated": false
+            },
+            {
+              "stage": "CAUTION",
+              "direction": "DOWN",
+              "label": "주의 ↓",
+              "from": "2026-10-12",
+              "to": "2026-10-12",
+              "days": 1,
+              "truncated": false
+            },
+            {
+              "stage": "STABLE",
+              "direction": "FLAT",
+              "label": "안정",
+              "from": "2026-10-13",
+              "to": "2026-11-27",
+              "days": 39,
+              "truncated": false
+            },
+            {
+              "stage": "CAUTION",
+              "direction": "DOWN",
+              "label": "주의 ↓",
+              "from": "2026-11-28",
+              "to": "2026-11-28",
+              "days": 1,
+              "truncated": false
+            },
+            {
+              "stage": "STABLE",
+              "direction": "FLAT",
+              "label": "안정",
+              "from": "2026-11-30",
+              "to": "2026-12-04",
+              "days": 5,
+              "truncated": false
+            },
+            {
+              "stage": "CAUTION",
+              "direction": "DOWN",
+              "label": "주의 ↓",
+              "from": "2026-12-05",
+              "to": "2026-12-05",
+              "days": 1,
+              "truncated": false
+            },
+            {
+              "stage": "STABLE",
+              "direction": "FLAT",
+              "label": "안정",
+              "from": "2026-12-07",
+              "to": "2026-12-25",
+              "days": 16,
+              "truncated": false
+            }
+          ]
+        }
+      },
+      "retail": {
+        "kindCode": "01",
+        "varietyCode": "shingo",
+        "varietyLabel": "신고",
+        "matchesWholesaleVariety": true,
+        "unit": "10개",
+        "unitKg": null,
+        "gradeLabel": "상품",
+        "key": "RETAIL_EA#V_01@HIGH",
+        "date": "2026-12-24",
+        "lagDays": 1,
+        "price": 29647,
+        "vsPrev": {
+          "date": "2026-12-23",
+          "value": 28735,
+          "pct": 3.2
+        },
+        "vsPrevMonth": {
+          "date": "2026-11",
+          "value": 26318,
+          "pct": 12.6
+        },
+        "vsYoy": {
+          "date": "2025-12",
+          "value": 28197,
+          "pct": 5.1
+        },
+        "vsNormal": {
+          "date": null,
+          "value": 32074,
+          "pct": -7.6,
+          "years": [
+            2025,
+            2023,
+            2021
+          ]
+        },
+        "mtd": {
+          "avg": 28500,
+          "days": 16,
+          "from": "2026-12-01",
+          "to": "2026-12-25",
+          "thin": false,
+          "vsPrevMonthPct": 8.3,
+          "vsYoyPct": 1.1,
+          "vsNormalPct": -11.1,
+          "yoyToDate": {
+            "value": 28461,
+            "days": 17,
+            "pct": 0.1
+          }
+        },
+        "spark": [
+          {
+            "date": "2026-12-17",
+            "price": 28455
+          },
+          {
+            "date": "2026-12-18",
+            "price": 28481
+          },
+          {
+            "date": "2026-12-21",
+            "price": 28512
+          },
+          {
+            "date": "2026-12-22",
+            "price": 28714
+          },
+          {
+            "date": "2026-12-23",
+            "price": 28735
+          },
+          {
+            "date": "2026-12-24",
+            "price": 29647
+          }
+        ],
+        "trend30": [
+          {
+            "date": "2026-11-26",
+            "price": 27592
+          },
+          {
+            "date": "2026-11-27",
+            "price": 27951
+          },
+          {
+            "date": "2026-11-30",
+            "price": 28085
+          },
+          {
+            "date": "2026-12-01",
+            "price": 28083
+          },
+          {
+            "date": "2026-12-02",
+            "price": 28050
+          },
+          {
+            "date": "2026-12-03",
+            "price": 28100
+          },
+          {
+            "date": "2026-12-07",
+            "price": 28095
+          },
+          {
+            "date": "2026-12-08",
+            "price": 28271
+          },
+          {
+            "date": "2026-12-09",
+            "price": 27770
+          },
+          {
+            "date": "2026-12-10",
+            "price": 29131
+          },
+          {
+            "date": "2026-12-11",
+            "price": 29028
+          },
+          {
+            "date": "2026-12-15",
+            "price": 28418
+          },
+          {
+            "date": "2026-12-16",
+            "price": 28505
+          },
+          {
+            "date": "2026-12-17",
+            "price": 28455
+          },
+          {
+            "date": "2026-12-18",
+            "price": 28481
+          },
+          {
+            "date": "2026-12-21",
+            "price": 28512
+          },
+          {
+            "date": "2026-12-22",
+            "price": 28714
+          },
+          {
+            "date": "2026-12-23",
+            "price": 28735
+          },
+          {
+            "date": "2026-12-24",
+            "price": 29647
+          }
+        ],
+        "trend30Ref": {
+          "yoy": [
+            {
+              "date": "2026-11-26",
+              "price": 27600
+            },
+            {
+              "date": "2026-11-27",
+              "price": 26366
+            },
+            {
+              "date": "2026-11-30",
+              "price": 26505
+            },
+            {
+              "date": "2026-12-01",
+              "price": 26505
+            },
+            {
+              "date": "2026-12-02",
+              "price": 27326
+            },
+            {
+              "date": "2026-12-03",
+              "price": 27089
+            },
+            {
+              "date": "2026-12-07",
+              "price": 29659
+            },
+            {
+              "date": "2026-12-08",
+              "price": 29659
+            },
+            {
+              "date": "2026-12-09",
+              "price": 29480
+            },
+            {
+              "date": "2026-12-10",
+              "price": 30193
+            },
+            {
+              "date": "2026-12-11",
+              "price": 29579
+            },
+            {
+              "date": "2026-12-15",
+              "price": 29940
+            },
+            {
+              "date": "2026-12-16",
+              "price": 30042
+            },
+            {
+              "date": "2026-12-17",
+              "price": 29670
+            },
+            {
+              "date": "2026-12-18",
+              "price": 26867
+            },
+            {
+              "date": "2026-12-21",
+              "price": 26651
+            },
+            {
+              "date": "2026-12-22",
+              "price": 26651
+            },
+            {
+              "date": "2026-12-23",
+              "price": 26767
+            },
+            {
+              "date": "2026-12-24",
+              "price": 28141
+            }
+          ],
+          "normal": [
+            {
+              "date": "2026-11-26",
+              "price": 28916
+            },
+            {
+              "date": "2026-11-27",
+              "price": 28505
+            },
+            {
+              "date": "2026-11-30",
+              "price": 29466
+            },
+            {
+              "date": "2026-12-01",
+              "price": 29466
+            },
+            {
+              "date": "2026-12-02",
+              "price": 29783
+            },
+            {
+              "date": "2026-12-03",
+              "price": 30391
+            },
+            {
+              "date": "2026-12-07",
+              "price": 32309
+            },
+            {
+              "date": "2026-12-08",
+              "price": 32362
+            },
+            {
+              "date": "2026-12-09",
+              "price": 32374
+            },
+            {
+              "date": "2026-12-10",
+              "price": 32622
+            },
+            {
+              "date": "2026-12-11",
+              "price": 32417
+            },
+            {
+              "date": "2026-12-15",
+              "price": 32585
+            },
+            {
+              "date": "2026-12-16",
+              "price": 32562
+            },
+            {
+              "date": "2026-12-17",
+              "price": 32326
+            },
+            {
+              "date": "2026-12-18",
+              "price": 31392
+            },
+            {
+              "date": "2026-12-21",
+              "price": 31411
+            },
+            {
+              "date": "2026-12-22",
+              "price": 31348
+            },
+            {
+              "date": "2026-12-23",
+              "price": 31993
+            },
+            {
+              "date": "2026-12-24",
+              "price": 32536
+            }
+          ],
+          "basis": "cal"
+        },
+        "grades": {
+          "HIGH": {
+            "label": "상품",
+            "date": "2026-12-24",
+            "price": 29647,
+            "vsPrev": {
+              "date": "2026-12-23",
+              "value": 28735,
+              "pct": 3.2
+            },
+            "vsPrevMonth": {
+              "date": "2026-11",
+              "value": 26318,
+              "pct": 12.6
+            },
+            "vsYoy": {
+              "date": "2025-12",
+              "value": 28197,
+              "pct": 5.1
+            },
+            "vsNormal": {
+              "date": null,
+              "value": 32074,
+              "pct": -7.6,
+              "years": [
+                2025,
+                2023,
+                2021
+              ]
+            },
+            "mtd": {
+              "avg": 28500,
+              "days": 16,
+              "from": "2026-12-01",
+              "to": "2026-12-25",
+              "thin": false,
+              "vsPrevMonthPct": 8.3,
+              "vsYoyPct": 1.1,
+              "vsNormalPct": -11.1,
+              "yoyToDate": {
+                "value": 28461,
+                "days": 17,
+                "pct": 0.1
+              }
+            }
+          },
+          "MID": {
+            "label": "중품",
+            "date": "2026-12-24",
+            "price": 22338,
+            "vsPrev": {
+              "date": "2026-12-23",
+              "value": 22163,
+              "pct": 0.8
+            },
+            "vsPrevMonth": {
+              "date": "2026-11",
+              "value": 19122,
+              "pct": 16.8
+            },
+            "vsYoy": {
+              "date": "2025-12",
+              "value": 22373,
+              "pct": -0.2
+            },
+            "vsNormal": {
+              "date": null,
+              "value": 24331,
+              "pct": -8.2,
+              "years": [
+                2025,
+                2023,
+                2021
+              ]
+            },
+            "mtd": {
+              "avg": 21577,
+              "days": 16,
+              "from": "2026-12-01",
+              "to": "2026-12-25",
+              "thin": false,
+              "vsPrevMonthPct": 12.8,
+              "vsYoyPct": -3.6,
+              "vsNormalPct": -11.3,
+              "yoyToDate": {
+                "value": 22700,
+                "days": 17,
+                "pct": -4.9
+              }
+            }
+          }
+        },
+        "passThrough": {
+          "prevMonth": 1.52,
+          "yoy": 0.88,
+          "wholesalePrevMonthPct": 8.3,
+          "wholesaleYoyPct": 5.8,
+          "wholesaleUnit": "15kg"
+        },
+        "ratioToWholesale": null,
+        "perUnit": {
+          "count": 10,
+          "high": 2965,
+          "mid": 2234
+        },
+        "gradeSpread": {
+          "pct": 32.7,
+          "normalPct": 27,
+          "years": 5
+        },
+        "rankAmongYears": {
+          "rank": 4,
+          "of": 6
+        },
+        "vsChuseok": null,
+        "wholesaleIndexed": {
+          "unit": "15kg",
+          "points": [
+            {
+              "date": "2026-11-26",
+              "price": 27592
+            },
+            {
+              "date": "2026-11-27",
+              "price": 25504
+            },
+            {
+              "date": "2026-11-30",
+              "price": 31191
+            },
+            {
+              "date": "2026-12-01",
+              "price": 27721
+            },
+            {
+              "date": "2026-12-02",
+              "price": 29477
+            },
+            {
+              "date": "2026-12-03",
+              "price": 28641
+            },
+            {
+              "date": "2026-12-07",
+              "price": 35508
+            },
+            {
+              "date": "2026-12-08",
+              "price": 29083
+            },
+            {
+              "date": "2026-12-09",
+              "price": 30196
+            },
+            {
+              "date": "2026-12-10",
+              "price": 35382
+            },
+            {
+              "date": "2026-12-11",
+              "price": 28598
+            },
+            {
+              "date": "2026-12-15",
+              "price": 35744
+            },
+            {
+              "date": "2026-12-16",
+              "price": 33897
+            },
+            {
+              "date": "2026-12-17",
+              "price": 33799
+            },
+            {
+              "date": "2026-12-18",
+              "price": 36103
+            },
+            {
+              "date": "2026-12-21",
+              "price": 37894
+            },
+            {
+              "date": "2026-12-22",
+              "price": 33773
+            },
+            {
+              "date": "2026-12-23",
+              "price": 37909
+            },
+            {
+              "date": "2026-12-24",
+              "price": 31168
+            }
+          ],
+          "lastPrice": 51293,
+          "lastDate": "2026-12-24"
+        },
+        "regions": {
+          "date": "2026-12-24",
+          "rows": [
+            {
+              "code": "2601",
+              "nameKo": "울산",
+              "price": 28050,
+              "vsNationalPct": -5.4,
+              "mid": 22450,
+              "normalVsNationalPct": -2.5,
+              "vsNormalPp": -2.9,
+              "normalYears": 5,
+              "vsWeekPct": 2,
+              "vsYoyPct": -3.9,
+              "spreadPct": 24.9
+            },
+            {
+              "code": "2501",
+              "nameKo": "대전",
+              "price": 28800,
+              "vsNationalPct": -2.9,
+              "mid": 23133,
+              "normalVsNationalPct": -0.4,
+              "vsNormalPp": -2.5,
+              "normalYears": 5,
+              "vsWeekPct": 0,
+              "vsYoyPct": -8.5,
+              "spreadPct": 24.5
+            },
+            {
+              "code": "2200",
+              "nameKo": "대구",
+              "price": 30250,
+              "vsNationalPct": 2,
+              "mid": 24100,
+              "normalVsNationalPct": 6.3,
+              "vsNormalPp": -4.3,
+              "normalYears": 5,
+              "vsWeekPct": 0,
+              "vsYoyPct": -12.1,
+              "spreadPct": 25.5
+            },
+            {
+              "code": "1101",
+              "nameKo": "서울",
+              "price": 31150,
+              "vsNationalPct": 5.1,
+              "mid": 22733,
+              "normalVsNationalPct": 0.2,
+              "vsNormalPp": 4.9,
+              "normalYears": 5,
+              "vsWeekPct": 8.7,
+              "vsYoyPct": 17.2,
+              "spreadPct": 37
+            },
+            {
+              "code": "2401",
+              "nameKo": "광주",
+              "price": 32367,
+              "vsNationalPct": 9.2,
+              "mid": 24900,
+              "normalVsNationalPct": 5,
+              "vsNormalPp": 4.2,
+              "normalYears": 5,
+              "vsWeekPct": 11.5,
+              "vsYoyPct": 8.5,
+              "spreadPct": 30
+            },
+            {
+              "code": "2100",
+              "nameKo": "부산",
+              "price": 35333,
+              "vsNationalPct": 19.2,
+              "mid": 19900,
+              "normalVsNationalPct": 3.7,
+              "vsNormalPp": 15.5,
+              "normalYears": 5,
+              "vsWeekPct": 0.1,
+              "vsYoyPct": 29.1,
+              "spreadPct": 77.6
+            },
+            {
+              "code": "2300",
+              "nameKo": "인천",
+              "price": 37700,
+              "vsNationalPct": 27.2,
+              "mid": 25750,
+              "normalVsNationalPct": 7.3,
+              "vsNormalPp": 19.9,
+              "normalYears": 5,
+              "vsWeekPct": 0,
+              "vsYoyPct": 14.9,
+              "spreadPct": 46.4
+            },
+            {
+              "code": "3911",
+              "nameKo": "제주",
+              "price": 38300,
+              "vsNationalPct": 29.2,
+              "mid": 27150,
+              "normalVsNationalPct": 4.7,
+              "vsNormalPp": 24.5,
+              "normalYears": 5,
+              "vsWeekPct": 0,
+              "vsYoyPct": 17.1,
+              "spreadPct": 41.1
+            }
+          ],
+          "min": {
+            "nameKo": "울산",
+            "price": 28050
+          },
+          "max": {
+            "nameKo": "제주",
+            "price": 38300
+          },
+          "median": 31759,
+          "national": 29647,
+          "nationalMid": 22338,
+          "maxMinRatio": 1.4,
+          "normalMaxMinRatio": 1.1,
+          "nationalVsWeekPct": 4.2,
+          "nationalVsYoyPct": 5.4
+        },
+        "cpi": {
+          "label": "배",
+          "month": "202611",
+          "index": 121.84,
+          "yoyPct": -4.4,
+          "momPct": -8.1,
+          "totalYoyPct": 2.7
+        }
+      },
+      "corps": {
+        "date": "2026-12-25",
+        "prevDate": "2026-12-24",
+        "yoyDate": "2025-12-25",
+        "total": {
+          "tons": 11.1,
+          "corps": [
+            {
+              "corpCode": "11000101",
+              "corpName": "서울청과",
+              "tons": 4.9,
+              "share": 0.437,
+              "prevShare": 0.268,
+              "yoyShare": 0.199
+            },
+            {
+              "corpCode": "11000105",
+              "corpName": "한국청과",
+              "tons": 2.9,
+              "share": 0.258,
+              "prevShare": 0.155,
+              "yoyShare": 0.196
+            },
+            {
+              "corpCode": "11000104",
+              "corpName": "동부팜청과",
+              "tons": 2.2,
+              "share": 0.201,
+              "prevShare": 0.145,
+              "yoyShare": 0.056
+            },
+            {
+              "corpCode": "11000103",
+              "corpName": "중앙청과",
+              "tons": 1.2,
+              "share": 0.104,
+              "prevShare": 0.259,
+              "yoyShare": 0.279
+            }
+          ]
+        },
+        "variety": {
+          "code": "shingo",
+          "nameKo": "신고",
+          "tons": 9.2,
+          "corps": [
+            {
+              "corpCode": "11000101",
+              "corpName": "서울청과",
+              "tons": 3,
+              "share": 0.32,
+              "prevShare": 0.268,
+              "yoyShare": 0.205
+            },
+            {
+              "corpCode": "11000105",
+              "corpName": "한국청과",
+              "tons": 2.9,
+              "share": 0.312,
+              "prevShare": 0.155,
+              "yoyShare": 0.202
+            },
+            {
+              "corpCode": "11000104",
+              "corpName": "동부팜청과",
+              "tons": 2.2,
+              "share": 0.242,
+              "prevShare": 0.145,
+              "yoyShare": 0.028
+            },
+            {
+              "corpCode": "11000103",
+              "corpName": "중앙청과",
+              "tons": 1.2,
+              "share": 0.125,
+              "prevShare": 0.259,
+              "yoyShare": 0.287
+            }
+          ]
+        },
+        "lanes": [
+          {
+            "unitTag": "15kg",
+            "unitLabel": "15kg",
+            "varietyCode": "shingo",
+            "qty": 579,
+            "tons": 8.7,
+            "marketAvg": 40656,
+            "corps": [
+              {
+                "corpCode": "11000101",
+                "corpName": "서울청과",
+                "qty": 197,
+                "qtyShare": 0.34,
+                "avg": 35497,
+                "vsMarketPct": -12.7
+              },
+              {
+                "corpCode": "11000105",
+                "corpName": "한국청과",
+                "qty": 192,
+                "qtyShare": 0.332,
+                "avg": 37656,
+                "vsMarketPct": -7.4
+              },
+              {
+                "corpCode": "11000104",
+                "corpName": "동부팜청과",
+                "qty": 149,
+                "qtyShare": 0.257,
+                "avg": 50242,
+                "vsMarketPct": 23.6
+              },
+              {
+                "corpCode": "11000103",
+                "corpName": "중앙청과",
+                "qty": 41,
+                "qtyShare": 0.071,
+                "avg": 44659,
+                "vsMarketPct": 9.8
+              }
+            ]
+          }
+        ]
+      },
+      "origins": {
+        "date": "2026-12-25",
+        "prevDate": "2026-12-24",
+        "yoyDate": "2025-12-25",
+        "count": 6,
+        "calendar": {
+          "seasonLabel": "2026/27",
+          "seasonStart": "2026-07-01",
+          "asOfDate": "2026-12-25",
+          "seasonDay": 178,
+          "normalSeasons": 5,
+          "progress": {
+            "currentTons": 11168.9,
+            "normalTonsToDate": 11880.9,
+            "vsNormalPct": -6,
+            "seasonEarly": false,
+            "lastTonsToDate": 11713.9,
+            "vsLastPct": -4.7,
+            "lastSeasonLabel": "2025/26",
+            "lastWindow": {
+              "from": "2025-07-01",
+              "to": "2025-12-25"
+            },
+            "lastChuseok": null
+          },
+          "rows": {
+            "전남 나주시": {
+              "normalOnset": "9/6",
+              "currentOnset": "9/8",
+              "deltaDays": 2,
+              "status": "active",
+              "yearRound": false,
+              "seasons": 5,
+              "vsNormalToDatePct": -7.1,
+              "vsLastToDatePct": -19.7,
+              "vsLastAlignedPct": null
+            },
+            "충남 천안시": {
+              "normalOnset": "9/5",
+              "currentOnset": "9/8",
+              "deltaDays": 3,
+              "status": "active",
+              "yearRound": false,
+              "seasons": 5,
+              "vsNormalToDatePct": -14.2,
+              "vsLastToDatePct": -20.5,
+              "vsLastAlignedPct": null
+            },
+            "경기 화성시": {
+              "normalOnset": "8/20",
+              "currentOnset": "8/31",
+              "deltaDays": 11,
+              "status": "active",
+              "yearRound": false,
+              "seasons": 5,
+              "vsNormalToDatePct": -19.1,
+              "vsLastToDatePct": -31.6,
+              "vsLastAlignedPct": null
+            },
+            "경기 이천시": {
+              "normalOnset": "9/4",
+              "currentOnset": "8/25",
+              "deltaDays": -10,
+              "status": "active",
+              "yearRound": false,
+              "seasons": 5,
+              "vsNormalToDatePct": -22.9,
+              "vsLastToDatePct": -29.6,
+              "vsLastAlignedPct": null
+            }
+          },
+          "notes": [],
+          "cropStarts": [
+            {
+              "variety": "shingo",
+              "label": "신고",
+              "startDate": "2026-08-28",
+              "sharePct": 91.4,
+              "lastStartDate": "2025-08-28"
+            }
+          ],
+          "cumulative": {
+            "current": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              5,
+              7,
+              13,
+              16,
+              20,
+              20,
+              20,
+              51,
+              58,
+              66,
+              85,
+              92,
+              105,
+              105,
+              142,
+              171,
+              194,
+              240,
+              285,
+              297,
+              297,
+              350,
+              397,
+              440,
+              484,
+              533,
+              554,
+              554,
+              656,
+              717,
+              773,
+              854,
+              912,
+              943,
+              943,
+              1049,
+              1116,
+              1180,
+              1250,
+              1313,
+              1381,
+              1381,
+              1603,
+              1795,
+              2096,
+              2501,
+              2980,
+              3304,
+              3304,
+              3855,
+              4402,
+              4864,
+              5394,
+              5861,
+              6145,
+              6145,
+              6562,
+              6684,
+              6826,
+              6828,
+              6828,
+              6828,
+              6828,
+              6838,
+              6865,
+              6916,
+              6987,
+              7052,
+              7075,
+              7075,
+              7149,
+              7184,
+              7243,
+              7278,
+              7323,
+              7327,
+              7327,
+              7406,
+              7431,
+              7472,
+              7497,
+              7540,
+              7559,
+              7559,
+              7617,
+              7673,
+              7749,
+              7793,
+              7864,
+              7877,
+              7877,
+              7977,
+              8025,
+              8095,
+              8158,
+              8231,
+              8256,
+              8256,
+              8360,
+              8444,
+              8497,
+              8560,
+              8628,
+              8634,
+              8634,
+              8764,
+              8841,
+              8920,
+              8998,
+              9077,
+              9096,
+              9096,
+              9215,
+              9297,
+              9384,
+              9492,
+              9595,
+              9628,
+              9628,
+              9780,
+              9839,
+              9915,
+              9978,
+              10047,
+              10055,
+              10055,
+              10140,
+              10189,
+              10242,
+              10299,
+              10341,
+              10357,
+              10357,
+              10436,
+              10472,
+              10530,
+              10565,
+              10608,
+              10612,
+              10612,
+              10716,
+              10752,
+              10803,
+              10847,
+              10886,
+              10899,
+              10899,
+              11004,
+              11043,
+              11104,
+              11158,
+              11169
+            ],
+            "last": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              4,
+              6,
+              13,
+              13,
+              28,
+              32,
+              37,
+              44,
+              48,
+              52,
+              52,
+              72,
+              86,
+              110,
+              138,
+              176,
+              186,
+              186,
+              272,
+              318,
+              359,
+              431,
+              502,
+              515,
+              515,
+              623,
+              666,
+              714,
+              761,
+              829,
+              853,
+              853,
+              991,
+              1054,
+              1162,
+              1236,
+              1377,
+              1409,
+              1409,
+              1678,
+              1890,
+              2154,
+              2504,
+              2879,
+              3079,
+              3079,
+              3649,
+              4121,
+              4570,
+              4972,
+              5477,
+              5839,
+              5839,
+              6337,
+              6686,
+              6864,
+              6988,
+              7051,
+              7088,
+              7088,
+              7088,
+              7088,
+              7088,
+              7100,
+              7130,
+              7167,
+              7167,
+              7326,
+              7577,
+              7673,
+              7723,
+              7797,
+              7820,
+              7820,
+              7894,
+              7937,
+              7976,
+              8022,
+              8072,
+              8082,
+              8082,
+              8155,
+              8202,
+              8238,
+              8297,
+              8364,
+              8366,
+              8366,
+              8532,
+              8613,
+              8711,
+              8791,
+              8901,
+              8919,
+              8919,
+              9077,
+              9157,
+              9210,
+              9288,
+              9382,
+              9403,
+              9403,
+              9560,
+              9648,
+              9739,
+              9832,
+              9930,
+              9941,
+              9941,
+              10090,
+              10177,
+              10221,
+              10325,
+              10418,
+              10435,
+              10435,
+              10585,
+              10654,
+              10708,
+              10753,
+              10816,
+              10821,
+              10821,
+              10932,
+              10984,
+              11061,
+              11120,
+              11181,
+              11181,
+              11181,
+              11267,
+              11317,
+              11368,
+              11418,
+              11469,
+              11477,
+              11477,
+              11566,
+              11624,
+              11670,
+              11714,
+              11732,
+              11739,
+              11739,
+              11806,
+              11837,
+              11847,
+              11847,
+              11847,
+              11868,
+              11868,
+              12144,
+              12182,
+              12229,
+              12281,
+              12349,
+              12357,
+              12357,
+              12487,
+              12536,
+              12590,
+              12652,
+              12716,
+              12737,
+              12737,
+              12873,
+              12919,
+              12960,
+              12991,
+              13018,
+              13020,
+              13020,
+              13142,
+              13211,
+              13307,
+              13445,
+              13579,
+              13652,
+              13652,
+              14015,
+              14297,
+              14604,
+              14901,
+              15227,
+              15456,
+              15456,
+              15821,
+              16088,
+              16310,
+              16450,
+              16495,
+              16505,
+              16505,
+              16507,
+              16507,
+              16507,
+              16507,
+              16564,
+              16584,
+              16584,
+              16622,
+              16643,
+              16683,
+              16740,
+              16793,
+              16799,
+              16799,
+              16853,
+              16915,
+              16954,
+              17025,
+              17059,
+              17059,
+              17059,
+              17135,
+              17175,
+              17207,
+              17235,
+              17269,
+              17270,
+              17270,
+              17368,
+              17403,
+              17430,
+              17463,
+              17485,
+              17488,
+              17488,
+              17565,
+              17598,
+              17644,
+              17689,
+              17725,
+              17730,
+              17730,
+              17791,
+              17825,
+              17883,
+              17923,
+              17965,
+              17974,
+              17974,
+              18058,
+              18099,
+              18144,
+              18177,
+              18220,
+              18226,
+              18226,
+              18320,
+              18351,
+              18367,
+              18393,
+              18413,
+              18419,
+              18419,
+              18503,
+              18538,
+              18576,
+              18633,
+              18673,
+              18678,
+              18678,
+              18777,
+              18821,
+              18863,
+              18895,
+              18935,
+              18935,
+              18935,
+              19023,
+              19062,
+              19092,
+              19151,
+              19183,
+              19189,
+              19189,
+              19234,
+              19264,
+              19294,
+              19326,
+              19351,
+              19354,
+              19354,
+              19409,
+              19446,
+              19462,
+              19520,
+              19603,
+              19639,
+              19639,
+              19669,
+              19679,
+              19709,
+              19738,
+              19762,
+              19766,
+              19766,
+              19816,
+              19851,
+              19859,
+              19891,
+              19926,
+              19940,
+              19940,
+              19992,
+              20020,
+              20040,
+              20065,
+              20089,
+              20094,
+              20094,
+              20136,
+              20162,
+              20183,
+              20215,
+              20234,
+              20245,
+              20245,
+              20318,
+              20344,
+              20362,
+              20390,
+              20410,
+              20416,
+              20416,
+              20464,
+              20493
+            ],
+            "normal": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              3,
+              3,
+              3,
+              3,
+              3,
+              10,
+              13,
+              15,
+              25,
+              31,
+              35,
+              40,
+              59,
+              70,
+              81,
+              101,
+              122,
+              144,
+              161,
+              188,
+              201,
+              232,
+              259,
+              310,
+              353,
+              385,
+              435,
+              473,
+              523,
+              570,
+              623,
+              664,
+              707,
+              767,
+              810,
+              871,
+              1025,
+              1177,
+              1299,
+              1449,
+              1674,
+              1883,
+              2026,
+              2300,
+              2618,
+              2889,
+              3062,
+              3309,
+              3517,
+              3756,
+              3906,
+              4160,
+              4357,
+              4604,
+              4796,
+              4917,
+              5153,
+              5345,
+              5525,
+              5620,
+              5837,
+              6027,
+              6143,
+              6336,
+              6506,
+              6644,
+              6703,
+              6834,
+              6944,
+              7018,
+              7060,
+              7102,
+              7153,
+              7196,
+              7240,
+              7292,
+              7314,
+              7346,
+              7403,
+              7465,
+              7512,
+              7585,
+              7681,
+              7734,
+              7781,
+              7848,
+              7910,
+              7965,
+              8011,
+              8068,
+              8109,
+              8150,
+              8201,
+              8267,
+              8316,
+              8371,
+              8443,
+              8496,
+              8553,
+              8628,
+              8702,
+              8764,
+              8849,
+              8923,
+              8981,
+              9039,
+              9115,
+              9198,
+              9246,
+              9328,
+              9404,
+              9457,
+              9510,
+              9584,
+              9661,
+              9713,
+              9803,
+              9877,
+              9943,
+              10025,
+              10102,
+              10181,
+              10235,
+              10325,
+              10397,
+              10449,
+              10525,
+              10593,
+              10647,
+              10683,
+              10741,
+              10799,
+              10842,
+              10884,
+              10943,
+              11000,
+              11043,
+              11103,
+              11161,
+              11204,
+              11249,
+              11307,
+              11361,
+              11396,
+              11450,
+              11492,
+              11522,
+              11560,
+              11603,
+              11649,
+              11722,
+              11770,
+              11817,
+              11854,
+              11881,
+              11925,
+              11970,
+              11994,
+              12035,
+              12063,
+              12069,
+              12069,
+              12069,
+              12291,
+              12347,
+              12473,
+              12587,
+              12671,
+              12712,
+              12876,
+              13048,
+              13164,
+              13313,
+              13464,
+              13594,
+              13712,
+              13878,
+              14112,
+              14259,
+              14400,
+              14597,
+              14750,
+              14910,
+              14958,
+              15100,
+              15193,
+              15321,
+              15414,
+              15468,
+              15600,
+              15712,
+              15809,
+              15893,
+              16048,
+              16162,
+              16236,
+              16340,
+              16448,
+              16531,
+              16577,
+              16665,
+              16749,
+              16805,
+              16836,
+              16886,
+              16918,
+              16934,
+              16957,
+              16985,
+              17001,
+              17017,
+              17055,
+              17100,
+              17123,
+              17152,
+              17173,
+              17192,
+              17217,
+              17250,
+              17285,
+              17301,
+              17342,
+              17382,
+              17407,
+              17441,
+              17481,
+              17521,
+              17544,
+              17581,
+              17625,
+              17647,
+              17669,
+              17702,
+              17737,
+              17758,
+              17805,
+              17853,
+              17868,
+              17894,
+              17928,
+              17977,
+              18009,
+              18052,
+              18099,
+              18121,
+              18147,
+              18188,
+              18244,
+              18265,
+              18298,
+              18336,
+              18366,
+              18400,
+              18444,
+              18487,
+              18503,
+              18541,
+              18593,
+              18620,
+              18644,
+              18677,
+              18724,
+              18753,
+              18797,
+              18838,
+              18859,
+              18880,
+              18921,
+              18956,
+              18983,
+              19032,
+              19074,
+              19098,
+              19129,
+              19182,
+              19228,
+              19257,
+              19299,
+              19349,
+              19383,
+              19406,
+              19452,
+              19503,
+              19533,
+              19574,
+              19605,
+              19625,
+              19652,
+              19701,
+              19737,
+              19759,
+              19788,
+              19820,
+              19845,
+              19868,
+              19910,
+              19941,
+              19956,
+              19984,
+              20019,
+              20036,
+              20062,
+              20113,
+              20146,
+              20161,
+              20185,
+              20208,
+              20230,
+              20251,
+              20279,
+              20303,
+              20321,
+              20344,
+              20382,
+              20395,
+              20416,
+              20456,
+              20484,
+              20500,
+              20526,
+              20562,
+              20579,
+              20596,
+              20627,
+              20655,
+              20670,
+              20696,
+              20728,
+              20747,
+              20766,
+              20790,
+              20819,
+              20832,
+              20863,
+              20899,
+              20914,
+              20933,
+              20972,
+              20999,
+              21011,
+              21030,
+              21052
+            ],
+            "lo": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              4,
+              6,
+              13,
+              13,
+              28,
+              32,
+              37,
+              44,
+              48,
+              52,
+              52,
+              72,
+              86,
+              110,
+              138,
+              176,
+              186,
+              186,
+              272,
+              318,
+              359,
+              431,
+              502,
+              515,
+              515,
+              623,
+              666,
+              714,
+              761,
+              829,
+              853,
+              853,
+              991,
+              1054,
+              1162,
+              1236,
+              1377,
+              1409,
+              1409,
+              1678,
+              1890,
+              2154,
+              2504,
+              2879,
+              3079,
+              3079,
+              3649,
+              4121,
+              4570,
+              4972,
+              5477,
+              5839,
+              5839,
+              6337,
+              6452,
+              6523,
+              6549,
+              6549,
+              6640,
+              6683,
+              6735,
+              6783,
+              6813,
+              6851,
+              6851,
+              6908,
+              6973,
+              7020,
+              7078,
+              7146,
+              7204,
+              7204,
+              7305,
+              7369,
+              7416,
+              7466,
+              7524,
+              7560,
+              7560,
+              7658,
+              7732,
+              7799,
+              7908,
+              7998,
+              8047,
+              8047,
+              8184,
+              8278,
+              8349,
+              8439,
+              8558,
+              8617,
+              8617,
+              8756,
+              8795,
+              8855,
+              8942,
+              9012,
+              9060,
+              9075,
+              9175,
+              9202,
+              9202,
+              9305,
+              9393,
+              9470,
+              9565,
+              9646,
+              9669,
+              9669,
+              9780,
+              9862,
+              9916,
+              9967,
+              10000,
+              10004,
+              10004,
+              10100,
+              10149,
+              10188,
+              10250,
+              10294,
+              10299,
+              10299,
+              10390,
+              10436,
+              10495,
+              10555,
+              10599,
+              10605,
+              10605,
+              10671,
+              10714,
+              10770,
+              10806,
+              10843,
+              10848,
+              10848,
+              10929,
+              10956,
+              10985,
+              11014,
+              11085,
+              11104,
+              11104,
+              11130,
+              11145,
+              11145,
+              11145,
+              11360,
+              11366,
+              11366,
+              11449,
+              11487,
+              11546,
+              11578,
+              11610,
+              11613,
+              11613,
+              11761,
+              11956,
+              12220,
+              12508,
+              12737,
+              12737,
+              12873,
+              12919,
+              12960,
+              12991,
+              13018,
+              13020,
+              13020,
+              13142,
+              13211,
+              13307,
+              13445,
+              13579,
+              13652,
+              13652,
+              14015,
+              14240,
+              14255,
+              14276,
+              14291,
+              14317,
+              14317,
+              14317,
+              14375,
+              14398,
+              14398,
+              14454,
+              14499,
+              14506,
+              14506,
+              14574,
+              14608,
+              14637,
+              14671,
+              14709,
+              14714,
+              14714,
+              14742,
+              14763,
+              14776,
+              14787,
+              14803,
+              14805,
+              14805,
+              14833,
+              14854,
+              14854,
+              14907,
+              14925,
+              14933,
+              14933,
+              15003,
+              15026,
+              15045,
+              15062,
+              15091,
+              15093,
+              15093,
+              15173,
+              15191,
+              15211,
+              15246,
+              15281,
+              15283,
+              15283,
+              15370,
+              15390,
+              15408,
+              15433,
+              15451,
+              15453,
+              15453,
+              15509,
+              15543,
+              15586,
+              15621,
+              15647,
+              15649,
+              15649,
+              15727,
+              15758,
+              15789,
+              15825,
+              15876,
+              15900,
+              15900,
+              15978,
+              16019,
+              16061,
+              16096,
+              16131,
+              16149,
+              16149,
+              16223,
+              16259,
+              16287,
+              16336,
+              16383,
+              16407,
+              16407,
+              16507,
+              16548,
+              16594,
+              16656,
+              16702,
+              16728,
+              16728,
+              16783,
+              16795,
+              16834,
+              16871,
+              16915,
+              16934,
+              16934,
+              16996,
+              17032,
+              17064,
+              17095,
+              17129,
+              17146,
+              17146,
+              17215,
+              17243,
+              17274,
+              17294,
+              17318,
+              17332,
+              17332,
+              17394,
+              17442,
+              17474,
+              17502,
+              17527,
+              17539,
+              17539,
+              17589,
+              17605,
+              17632,
+              17710,
+              17740,
+              17750,
+              17750,
+              17823,
+              17854,
+              17879,
+              17914,
+              17947,
+              17958,
+              17958,
+              18033,
+              18070,
+              18102,
+              18138,
+              18168,
+              18180,
+              18180,
+              18262,
+              18289,
+              18318,
+              18354,
+              18381,
+              18391,
+              18391,
+              18433
+            ],
+            "hi": [
+              1,
+              1,
+              1,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              5,
+              7,
+              7,
+              7,
+              7,
+              34,
+              49,
+              58,
+              103,
+              121,
+              121,
+              121,
+              186,
+              218,
+              234,
+              277,
+              299,
+              313,
+              313,
+              382,
+              420,
+              461,
+              503,
+              552,
+              579,
+              579,
+              675,
+              753,
+              814,
+              867,
+              913,
+              943,
+              943,
+              1049,
+              1119,
+              1229,
+              1491,
+              1952,
+              2364,
+              2915,
+              3419,
+              3876,
+              3876,
+              4603,
+              5195,
+              5624,
+              5782,
+              5782,
+              5782,
+              5939,
+              6239,
+              6450,
+              6540,
+              6540,
+              6552,
+              6552,
+              6552,
+              6552,
+              6667,
+              6678,
+              6682,
+              7027,
+              7027,
+              7377,
+              7596,
+              7682,
+              7827,
+              7827,
+              7827,
+              7827,
+              7837,
+              7854,
+              7892,
+              7972,
+              8058,
+              8124,
+              8124,
+              8198,
+              8291,
+              8385,
+              8459,
+              8539,
+              8572,
+              8572,
+              8624,
+              8726,
+              8762,
+              8881,
+              8905,
+              8924,
+              8924,
+              9009,
+              9053,
+              9132,
+              9209,
+              9272,
+              9301,
+              9301,
+              9438,
+              9564,
+              9652,
+              9758,
+              9844,
+              9844,
+              9844,
+              9946,
+              10004,
+              10090,
+              10172,
+              10242,
+              10255,
+              10255,
+              10339,
+              10419,
+              10530,
+              10610,
+              10709,
+              10728,
+              10728,
+              10917,
+              11000,
+              11114,
+              11213,
+              11345,
+              11361,
+              11361,
+              11521,
+              11565,
+              11648,
+              11709,
+              11760,
+              11760,
+              11760,
+              11851,
+              11884,
+              11939,
+              12004,
+              12063,
+              12072,
+              12072,
+              12157,
+              12203,
+              12267,
+              12334,
+              12399,
+              12404,
+              12404,
+              12479,
+              12534,
+              12574,
+              12612,
+              12639,
+              12639,
+              12639,
+              12694,
+              12753,
+              12801,
+              12830,
+              12915,
+              12926,
+              12926,
+              12926,
+              12926,
+              13171,
+              13354,
+              13618,
+              14005,
+              14240,
+              14240,
+              14913,
+              15471,
+              15926,
+              16377,
+              16778,
+              16977,
+              16977,
+              17400,
+              17594,
+              17671,
+              17730,
+              17794,
+              17794,
+              17794,
+              17794,
+              17794,
+              17794,
+              17802,
+              17929,
+              17929,
+              17929,
+              18011,
+              18061,
+              18129,
+              18211,
+              18307,
+              18350,
+              18350,
+              18451,
+              18498,
+              18572,
+              18614,
+              18675,
+              18680,
+              18680,
+              18782,
+              18829,
+              18854,
+              18885,
+              18938,
+              18950,
+              18950,
+              19028,
+              19084,
+              19148,
+              19201,
+              19224,
+              19234,
+              19234,
+              19318,
+              19365,
+              19399,
+              19487,
+              19561,
+              19565,
+              19565,
+              19666,
+              19710,
+              19760,
+              19817,
+              19879,
+              19882,
+              19882,
+              19972,
+              20016,
+              20068,
+              20123,
+              20208,
+              20214,
+              20214,
+              20300,
+              20348,
+              20403,
+              20467,
+              20544,
+              20558,
+              20558,
+              20664,
+              20735,
+              20783,
+              20829,
+              20900,
+              20912,
+              20912,
+              21014,
+              21064,
+              21075,
+              21113,
+              21172,
+              21181,
+              21181,
+              21256,
+              21290,
+              21336,
+              21400,
+              21454,
+              21467,
+              21467,
+              21596,
+              21647,
+              21709,
+              21773,
+              21832,
+              21837,
+              21837,
+              21981,
+              22015,
+              22073,
+              22112,
+              22149,
+              22175,
+              22175,
+              22288,
+              22338,
+              22388,
+              22428,
+              22452,
+              22459,
+              22459,
+              22603,
+              22644,
+              22683,
+              22732,
+              22772,
+              22773,
+              22773,
+              22906,
+              22933,
+              22963,
+              23001,
+              23058,
+              23066,
+              23066,
+              23204,
+              23235,
+              23264,
+              23311,
+              23339,
+              23344,
+              23344,
+              23417,
+              23448,
+              23485,
+              23519,
+              23550,
+              23555,
+              23555,
+              23632,
+              23655,
+              23676,
+              23706,
+              23757,
+              23763,
+              23763,
+              23845,
+              23878,
+              23923,
+              23962,
+              23998,
+              24004,
+              24004,
+              24055,
+              24076,
+              24103,
+              24147,
+              24196,
+              24198,
+              24198,
+              24310,
+              24333,
+              24363,
+              24391,
+              24411
+            ]
+          },
+          "monthly": [
+            {
+              "month": 7,
+              "current": 19.9,
+              "partial": false,
+              "last": 0.8,
+              "normal": 15.3,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 8,
+              "current": 1029.1,
+              "partial": false,
+              "last": 514.2,
+              "normal": 1283.3,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 9,
+              "current": 5866.7,
+              "partial": false,
+              "last": 6170.5,
+              "normal": 5645.4,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 10,
+              "current": 1339.9,
+              "partial": false,
+              "last": 1678.4,
+              "normal": 1683.7,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 11,
+              "current": 1884.1,
+              "partial": false,
+              "last": 2071.4,
+              "normal": 2054.9,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 12,
+              "current": 1029.3,
+              "partial": true,
+              "last": 1411.6,
+              "normal": 1386.6,
+              "lastMtd": 1278.6,
+              "normalMtd": 1198.3
+            },
+            {
+              "month": 1,
+              "current": null,
+              "partial": false,
+              "last": 1805.3,
+              "normal": 3739.6,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 2,
+              "current": null,
+              "partial": false,
+              "last": 3146.9,
+              "normal": 1482.4,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 3,
+              "current": null,
+              "partial": false,
+              "last": 1026,
+              "normal": 1044.5,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 4,
+              "current": null,
+              "partial": false,
+              "last": 1070.2,
+              "normal": 1073.1,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 5,
+              "current": null,
+              "partial": false,
+              "last": 871.1,
+              "normal": 914.8,
+              "lastMtd": null,
+              "normalMtd": null
+            },
+            {
+              "month": 6,
+              "current": null,
+              "partial": false,
+              "last": 726.5,
+              "normal": 728.7,
+              "lastMtd": null,
+              "normalMtd": null
+            }
+          ],
+          "season": {
+            "lengthDays": 365,
+            "asOfDoy": 177,
+            "monthStarts": [
+              0,
+              31,
+              62,
+              92,
+              123,
+              153,
+              184,
+              215,
+              243,
+              274,
+              304,
+              335
+            ],
+            "months": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "bars": {
+            "전남 나주시": {
+              "normal": {
+                "onset": 67,
+                "peak": 74,
+                "end": 301
+              },
+              "current": {
+                "onset": 69,
+                "to": 177
+              }
+            },
+            "충남 천안시": {
+              "normal": {
+                "onset": 66,
+                "peak": 208,
+                "end": 364
+              },
+              "current": {
+                "onset": 69,
+                "to": 177
+              }
+            },
+            "경기 화성시": {
+              "normal": {
+                "onset": 50,
+                "peak": 206,
+                "end": 364
+              },
+              "current": {
+                "onset": 61,
+                "to": 177
+              }
+            },
+            "경기 이천시": {
+              "normal": {
+                "onset": 65,
+                "peak": 202,
+                "end": 352
+              },
+              "current": {
+                "onset": 55,
+                "to": 177
+              }
+            }
+          }
+        },
+        "total": {
+          "tons": 11.1,
+          "sidos": [
+            {
+              "key": "전남",
+              "label": "전남",
+              "sido": "전남",
+              "tons": 5.4,
+              "share": 0.486,
+              "prevShare": 0.11,
+              "yoyShare": 0.092
+            },
+            {
+              "key": "경기",
+              "label": "경기",
+              "sido": "경기",
+              "tons": 2.5,
+              "share": 0.226,
+              "prevShare": 0.447,
+              "yoyShare": 0.449
+            },
+            {
+              "key": "충남",
+              "label": "충남",
+              "sido": "충남",
+              "tons": 1.8,
+              "share": 0.162,
+              "prevShare": 0.165,
+              "yoyShare": 0.352
+            },
+            {
+              "key": "광주",
+              "label": "광주",
+              "sido": "광주",
+              "tons": 1.1,
+              "share": 0.097,
+              "prevShare": 0.173,
+              "yoyShare": 0
+            },
+            {
+              "key": "전북",
+              "label": "전북",
+              "sido": "전북",
+              "tons": 0.3,
+              "share": 0.03,
+              "prevShare": 0.037,
+              "yoyShare": 0
+            }
+          ]
+        },
+        "variety": {
+          "code": "shingo",
+          "nameKo": "신고",
+          "tons": 9.2,
+          "sidos": [
+            {
+              "key": "전남",
+              "label": "전남",
+              "sido": "전남",
+              "tons": 3.5,
+              "share": 0.379,
+              "prevShare": 0.11,
+              "yoyShare": 0.065
+            },
+            {
+              "key": "경기",
+              "label": "경기",
+              "sido": "경기",
+              "tons": 2.5,
+              "share": 0.273,
+              "prevShare": 0.447,
+              "yoyShare": 0.463
+            },
+            {
+              "key": "충남",
+              "label": "충남",
+              "sido": "충남",
+              "tons": 1.8,
+              "share": 0.195,
+              "prevShare": 0.165,
+              "yoyShare": 0.362
+            },
+            {
+              "key": "광주",
+              "label": "광주",
+              "sido": "광주",
+              "tons": 1.1,
+              "share": 0.117,
+              "prevShare": 0.173,
+              "yoyShare": 0
+            },
+            {
+              "key": "전북",
+              "label": "전북",
+              "sido": "전북",
+              "tons": 0.3,
+              "share": 0.036,
+              "prevShare": 0.037,
+              "yoyShare": 0
+            }
+          ]
+        },
+        "table": {
+          "scope": "variety",
+          "label": "신고",
+          "tons": 9.2,
+          "lanes": [
+            {
+              "unitTag": "15kg",
+              "unitLabel": "15kg",
+              "marketAvg": 40656
+            }
+          ],
+          "rows": [
+            {
+              "key": "전남 나주시",
+              "label": "전남 나주시",
+              "sido": "전남",
+              "tons": 3.5,
+              "share": 0.379,
+              "prevShare": 0.11,
+              "yoyShare": 0.065,
+              "isNew": false,
+              "isNewVsYoy": false,
+              "prices": [
+                {
+                  "unitTag": "15kg",
+                  "avg": 35497,
+                  "vsMarketPct": -12.7
+                }
+              ]
+            },
+            {
+              "key": "경기 화성시",
+              "label": "경기 화성시",
+              "sido": "경기",
+              "tons": 1.9,
+              "share": 0.207,
+              "prevShare": 0.063,
+              "yoyShare": 0.103,
+              "isNew": false,
+              "isNewVsYoy": false,
+              "prices": [
+                {
+                  "unitTag": "15kg",
+                  "avg": 52882,
+                  "vsMarketPct": 30.1
+                }
+              ]
+            },
+            {
+              "key": "충남 천안시",
+              "label": "충남 천안시",
+              "sido": "충남",
+              "tons": 1.8,
+              "share": 0.195,
+              "prevShare": 0.086,
+              "yoyShare": 0.24,
+              "isNew": false,
+              "isNewVsYoy": false,
+              "prices": [
+                {
+                  "unitTag": "15kg",
+                  "avg": 33000,
+                  "vsMarketPct": -18.8
+                }
+              ]
+            },
+            {
+              "key": "광주 나주시",
+              "label": "광주 나주시",
+              "sido": "광주",
+              "tons": 1.1,
+              "share": 0.117,
+              "prevShare": 0,
+              "yoyShare": 0,
+              "isNew": true,
+              "isNewVsYoy": true,
+              "prices": [
+                {
+                  "unitTag": "15kg",
+                  "avg": 45417,
+                  "vsMarketPct": 11.7
+                }
+              ]
+            },
+            {
+              "key": "경기 이천시",
+              "label": "경기 이천시",
+              "sido": "경기",
+              "tons": 0.6,
+              "share": 0.067,
+              "prevShare": 0.039,
+              "yoyShare": 0,
+              "isNew": false,
+              "isNewVsYoy": true,
+              "prices": [
+                {
+                  "unitTag": "15kg",
+                  "avg": 44659,
+                  "vsMarketPct": 9.8
+                }
+              ]
+            },
+            {
+              "key": "전북 전주시",
+              "label": "전북 전주시",
+              "sido": "전북",
+              "tons": 0.3,
+              "share": 0.036,
+              "prevShare": 0.037,
+              "yoyShare": 0,
+              "isNew": false,
+              "isNewVsYoy": true,
+              "prices": [
+                {
+                  "unitTag": "15kg",
+                  "avg": 35000,
+                  "vsMarketPct": -13.9
+                }
+              ]
+            }
+          ]
+        },
+        "corpMatrix": {
+          "corps": [
+            {
+              "corpCode": "11000101",
+              "corpName": "서울청과",
+              "tons": 3
+            },
+            {
+              "corpCode": "11000105",
+              "corpName": "한국청과",
+              "tons": 2.9
+            },
+            {
+              "corpCode": "11000104",
+              "corpName": "동부팜청과",
+              "tons": 2.2
+            },
+            {
+              "corpCode": "11000103",
+              "corpName": "중앙청과",
+              "tons": 1.2
+            }
+          ],
+          "rows": [
+            {
+              "key": "전남 나주시",
+              "label": "전남 나주시",
+              "sido": "전남",
+              "tons": 3.5,
+              "cells": {
+                "11000101": 0.845,
+                "11000103": 0.155
+              },
+              "cellTons": {
+                "11000101": 3,
+                "11000103": 0.5
+              },
+              "topCorp": {
+                "corpCode": "11000101",
+                "share": 0.845
+              }
+            },
+            {
+              "key": "경기 화성시",
+              "label": "경기 화성시",
+              "sido": "경기",
+              "tons": 1.9,
+              "cells": {
+                "11000104": 1
+              },
+              "cellTons": {
+                "11000104": 1.9
+              },
+              "topCorp": {
+                "corpCode": "11000104",
+                "share": 1
+              }
+            },
+            {
+              "key": "충남 천안시",
+              "label": "충남 천안시",
+              "sido": "충남",
+              "tons": 1.8,
+              "cells": {
+                "11000105": 1
+              },
+              "cellTons": {
+                "11000105": 1.8
+              },
+              "topCorp": {
+                "corpCode": "11000105",
+                "share": 1
+              }
+            },
+            {
+              "key": "광주 나주시",
+              "label": "광주 나주시",
+              "sido": "광주",
+              "tons": 1.1,
+              "cells": {
+                "11000105": 1
+              },
+              "cellTons": {
+                "11000105": 1.1
+              },
+              "topCorp": {
+                "corpCode": "11000105",
+                "share": 1
+              }
+            },
+            {
+              "key": "경기 이천시",
+              "label": "경기 이천시",
+              "sido": "경기",
+              "tons": 0.6,
+              "cells": {
+                "11000103": 1
+              },
+              "cellTons": {
+                "11000103": 0.6
+              },
+              "topCorp": {
+                "corpCode": "11000103",
+                "share": 1
+              }
+            },
+            {
+              "key": "전북 전주시",
+              "label": "전북 전주시",
+              "sido": "전북",
+              "tons": 0.3,
+              "cells": {
+                "11000104": 1
+              },
+              "cellTons": {
+                "11000104": 0.3
+              },
+              "topCorp": {
+                "corpCode": "11000104",
+                "share": 1
+              }
+            }
+          ]
+        }
+      },
+      "cert": {
+        "window": {
+          "from": "2026-11-26",
+          "to": "2026-12-25"
+        },
+        "gapSharePct": 21.7,
+        "gapPrevSharePct": 20.4,
+        "ecoSharePct": 0,
+        "gapPremiumPct": 15.9,
+        "gapPremiumLane": "15kg",
+        "topCorp": {
+          "corpName": "서울청과",
+          "gapSharePct": 47.4
+        }
+      },
+      "national": {
+        "basis": {
+          "date": "2026-12-24",
+          "lagDays": 1,
+          "corpRatio": 1,
+          "window": [
+            "2026-12-16",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24"
+          ],
+          "windowPrev": [
+            "2026-12-09",
+            "2026-12-10",
+            "2026-12-11",
+            "2026-12-14",
+            "2026-12-15"
+          ],
+          "skipped": [
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19"
+          ],
+          "yoyWindow": [
+            "2025-12-18",
+            "2025-12-19",
+            "2025-12-22",
+            "2025-12-23",
+            "2025-12-24"
+          ],
+          "yoyChuseokWindow": null,
+          "provisional": {
+            "date": "2026-12-25",
+            "corpRatio": 0.802
+          }
+        },
+        "marketCount": 32,
+        "nationalTons": 1105.9,
+        "garakTons": 309.4,
+        "mafraGarakTons": 300.1,
+        "garakShare": 0.28,
+        "leader": {
+          "code": "220001",
+          "nameKo": "대구북부",
+          "tons": 82.4,
+          "share": 0.074,
+          "vsGarakRatio": 0.3
+        },
+        "yoy": {
+          "window": [
+            "2025-12-18",
+            "2025-12-19",
+            "2025-12-22",
+            "2025-12-23",
+            "2025-12-24"
+          ],
+          "national": -6.6,
+          "garak": 5.1,
+          "leader": 33.5,
+          "garakShare": 0.249,
+          "leaderShare": 0.052
+        },
+        "yoyChuseok": null,
+        "bars": [
+          {
+            "code": "110001",
+            "nameKo": "서울가락(원표)",
+            "tons": 309.4,
+            "share": 0.28,
+            "prevShare": 0.277,
+            "yoyShare": 0.249,
+            "isGarak": true,
+            "partial": false
+          },
+          {
+            "code": "220001",
+            "nameKo": "대구북부",
+            "tons": 82.4,
+            "share": 0.074,
+            "prevShare": 0.09,
+            "yoyShare": 0.052,
+            "isGarak": false,
+            "partial": false
+          },
+          {
+            "code": "210001",
+            "nameKo": "부산엄궁",
+            "tons": 75.6,
+            "share": 0.068,
+            "prevShare": 0.123,
+            "yoyShare": 0.064,
+            "isGarak": false,
+            "partial": false
+          },
+          {
+            "code": "240004",
+            "nameKo": "광주서부",
+            "tons": 62.2,
+            "share": 0.056,
+            "prevShare": 0.057,
+            "yoyShare": 0.098,
+            "isGarak": false,
+            "partial": false
+          },
+          {
+            "code": "311201",
+            "nameKo": "구리",
+            "tons": 55.5,
+            "share": 0.05,
+            "prevShare": 0.037,
+            "yoyShare": 0.065,
+            "isGarak": false,
+            "partial": false
+          },
+          {
+            "code": "210009",
+            "nameKo": "부산반여",
+            "tons": 52.1,
+            "share": 0.047,
+            "prevShare": 0.033,
+            "yoyShare": 0.057,
+            "isGarak": false,
+            "partial": true
+          },
+          {
+            "code": "__etc__",
+            "nameKo": "기타 26시장",
+            "tons": 468.9,
+            "share": 0.424,
+            "prevShare": 0.383,
+            "yoyShare": 0.416,
+            "isGarak": false,
+            "partial": true
+          }
+        ],
+        "rank": [
+          {
+            "rank": 1,
+            "code": "110001",
+            "nameKo": "서울가락(원표)",
+            "region": "수도권",
+            "tons": 309.4,
+            "share": 0.28,
+            "yoyShare": 0.249,
+            "yoyPct": 5.1,
+            "rankDelta": 0,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2677,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.156,
+            "partialDays": 0,
+            "isGarak": true
+          },
+          {
+            "rank": 2,
+            "code": "220001",
+            "nameKo": "대구북부",
+            "region": "영남",
+            "tons": 82.4,
+            "share": 0.074,
+            "yoyShare": 0.052,
+            "yoyPct": 33.5,
+            "rankDelta": 1,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2809,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.325,
+            "partialDays": 0,
+            "isGarak": false
+          },
+          {
+            "rank": 3,
+            "code": "210001",
+            "nameKo": "부산엄궁",
+            "region": "영남",
+            "tons": 75.6,
+            "share": 0.068,
+            "yoyShare": 0.064,
+            "yoyPct": -0.4,
+            "rankDelta": -1,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2512,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.482,
+            "partialDays": 0,
+            "isGarak": false
+          },
+          {
+            "rank": 4,
+            "code": "240004",
+            "nameKo": "광주서부",
+            "region": "호남",
+            "tons": 62.2,
+            "share": 0.056,
+            "yoyShare": 0.098,
+            "yoyPct": -46.2,
+            "rankDelta": 0,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2497,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.182,
+            "partialDays": 0,
+            "isGarak": false
+          },
+          {
+            "rank": 5,
+            "code": "311201",
+            "nameKo": "구리",
+            "region": "수도권",
+            "tons": 55.5,
+            "share": 0.05,
+            "yoyShare": 0.065,
+            "yoyPct": -27.4,
+            "rankDelta": 2,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2518,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.207,
+            "partialDays": 0,
+            "isGarak": false
+          },
+          {
+            "rank": 6,
+            "code": "210009",
+            "nameKo": "부산반여",
+            "region": "영남",
+            "tons": 52.1,
+            "share": 0.047,
+            "yoyShare": 0.057,
+            "yoyPct": -22.8,
+            "rankDelta": 2,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2631,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.458,
+            "partialDays": 1,
+            "isGarak": false
+          },
+          {
+            "rank": 7,
+            "code": "250001",
+            "nameKo": "대전오정",
+            "region": "충청",
+            "tons": 42.3,
+            "share": 0.038,
+            "yoyShare": 0.025,
+            "yoyPct": 43.1,
+            "rankDelta": 2,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2545,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.814,
+            "partialDays": 0,
+            "isGarak": false
+          },
+          {
+            "rank": 8,
+            "code": "240001",
+            "nameKo": "광주각화",
+            "region": "호남",
+            "tons": 40.4,
+            "share": 0.037,
+            "yoyShare": 0.032,
+            "yoyPct": 6.5,
+            "rankDelta": -3,
+            "lane": {
+              "unitKg": 15,
+              "perKg": 2804,
+              "unitMismatch": false
+            },
+            "nonghyupShare": 0.538,
+            "partialDays": 1,
+            "isGarak": false
+          }
+        ],
+        "prevLeader": {
+          "code": "110001",
+          "nameKo": "서울가락(원표)"
+        },
+        "regions": [
+          {
+            "region": "수도권",
+            "tons": 494.8,
+            "share": 0.447,
+            "yoyShare": 0.472
+          },
+          {
+            "region": "영남",
+            "tons": 365.2,
+            "share": 0.33,
+            "yoyShare": 0.284
+          },
+          {
+            "region": "호남",
+            "tons": 129.9,
+            "share": 0.117,
+            "yoyShare": 0.153
+          },
+          {
+            "region": "충청",
+            "tons": 96.5,
+            "share": 0.087,
+            "yoyShare": 0.076
+          },
+          {
+            "region": "강원",
+            "tons": 19.5,
+            "share": 0.018,
+            "yoyShare": 0.015
+          }
+        ],
+        "nonghyup": {
+          "tons": 400.7,
+          "share": 0.362,
+          "yoyShare": 0.383,
+          "top": [
+            {
+              "market": "서울가락",
+              "corpName": "농협(공)",
+              "tons": 48.3
+            },
+            {
+              "market": "부산엄궁",
+              "corpName": "농협부산(공)",
+              "tons": 36.4
+            },
+            {
+              "market": "대전오정",
+              "corpName": "농협대전(공)",
+              "tons": 34.4
+            },
+            {
+              "market": "부산반여",
+              "corpName": "농협반여(공)",
+              "tons": 23.8
+            },
+            {
+              "market": "대구북부",
+              "corpName": "농협북대구(공)",
+              "tons": 23.5
+            }
+          ]
+        },
+        "lanes": {
+          "variety": {
+            "code": "shingo",
+            "nameKo": "신고"
+          },
+          "requested": {
+            "code": "shingo",
+            "nameKo": "신고"
+          },
+          "varietyFallback": false,
+          "basisKg": 15,
+          "columns": [
+            {
+              "unitKg": 15,
+              "label": "신고 15kg",
+              "isBasis": true
+            },
+            {
+              "unitKg": 5,
+              "label": "신고 5kg",
+              "isBasis": false
+            }
+          ],
+          "rows": [
+            {
+              "code": "110001",
+              "nameKo": "서울가락(원표)",
+              "kind": "garak",
+              "tons": 309.4,
+              "partial": false,
+              "cells": [
+                {
+                  "unitKg": 15,
+                  "perKg": 2677,
+                  "vsGarakPct": null,
+                  "kg": 52005,
+                  "unitMismatch": false,
+                  "thin": false,
+                  "normalVsGarakPct": null,
+                  "vsNormalPp": null,
+                  "normalYears": 0
+                },
+                {
+                  "unitKg": 5,
+                  "perKg": 3200,
+                  "vsGarakPct": null,
+                  "kg": 1040,
+                  "unitMismatch": false,
+                  "thin": false,
+                  "normalVsGarakPct": null,
+                  "vsNormalPp": null,
+                  "normalYears": 0
+                }
+              ],
+              "itemPerKg": 2737,
+              "smallPackShare": 0.068
+            },
+            {
+              "code": "220001",
+              "nameKo": "대구북부",
+              "kind": "market",
+              "tons": 82.4,
+              "partial": false,
+              "cells": [
+                {
+                  "unitKg": 15,
+                  "perKg": 2809,
+                  "vsGarakPct": 4.9,
+                  "kg": 16095,
+                  "unitMismatch": false,
+                  "thin": false,
+                  "normalVsGarakPct": 4.7,
+                  "vsNormalPp": 0.2,
+                  "normalYears": 4
+                },
+                null
+              ],
+              "itemPerKg": 2809,
+              "smallPackShare": 0
+            },
+            {
+              "code": "210001",
+              "nameKo": "부산엄궁",
+              "kind": "market",
+              "tons": 75.6,
+              "partial": false,
+              "cells": [
+                {
+                  "unitKg": 15,
+                  "perKg": 2512,
+                  "vsGarakPct": -6.2,
+                  "kg": 24750,
+                  "unitMismatch": false,
+                  "thin": false,
+                  "normalVsGarakPct": -2.2,
+                  "vsNormalPp": -4,
+                  "normalYears": 4
+                },
+                null
+              ],
+              "itemPerKg": 2478,
+              "smallPackShare": 0
+            },
+            {
+              "code": "240004",
+              "nameKo": "광주서부",
+              "kind": "market",
+              "tons": 62.2,
+              "partial": false,
+              "cells": [
+                {
+                  "unitKg": 15,
+                  "perKg": 2497,
+                  "vsGarakPct": -6.7,
+                  "kg": 10170,
+                  "unitMismatch": false,
+                  "thin": false,
+                  "normalVsGarakPct": -3.9,
+                  "vsNormalPp": -2.8,
+                  "normalYears": 4
+                },
+                null
+              ],
+              "itemPerKg": 2498,
+              "smallPackShare": 0
+            },
+            {
+              "code": "__national__",
+              "nameKo": "전국 가중",
+              "kind": "national",
+              "tons": 1105.9,
+              "partial": false,
+              "cells": [
+                {
+                  "unitKg": 15,
+                  "perKg": 2653,
+                  "vsGarakPct": -0.9,
+                  "kg": 209580,
+                  "unitMismatch": false,
+                  "thin": false,
+                  "normalVsGarakPct": null,
+                  "vsNormalPp": null,
+                  "normalYears": 0
+                },
+                {
+                  "unitKg": 5,
+                  "perKg": 2855,
+                  "vsGarakPct": -10.8,
+                  "kg": 2040,
+                  "unitMismatch": false,
+                  "thin": false,
+                  "normalVsGarakPct": null,
+                  "vsNormalPp": null,
+                  "normalYears": 0
+                }
+              ],
+              "itemPerKg": 2666,
+              "smallPackShare": 0.04
+            }
+          ]
+        },
+        "deltas": [
+          {
+            "label": "가락 공문 '상' 15kg",
+            "unitKg": 15,
+            "cur": 51293,
+            "prev": 62387,
+            "pct": -17.8,
+            "kind": "official"
+          },
+          {
+            "label": "가락 원표 신고 15kg",
+            "unitKg": 15,
+            "cur": 2677,
+            "prev": 2861,
+            "pct": -6.4,
+            "kind": "garak"
+          },
+          {
+            "label": "대구북부 신고 15kg",
+            "unitKg": 15,
+            "cur": 2809,
+            "prev": 2736,
+            "pct": 2.7,
+            "kind": "market"
+          },
+          {
+            "label": "부산엄궁 신고 15kg",
+            "unitKg": 15,
+            "cur": 2512,
+            "prev": 2564,
+            "pct": -2,
+            "kind": "market"
+          },
+          {
+            "label": "광주서부 신고 15kg",
+            "unitKg": 15,
+            "cur": 2497,
+            "prev": 2591,
+            "pct": -3.6,
+            "kind": "market"
+          }
+        ],
+        "prevDate": "2026-12-23",
+        "mix": {
+          "garak": {
+            "units": [
+              {
+                "key": "15",
+                "label": "15kg",
+                "share": 0.932
+              },
+              {
+                "key": "4",
+                "label": "4kg",
+                "share": 0.049
+              },
+              {
+                "key": "5",
+                "label": "5kg",
+                "share": 0.008
+              },
+              {
+                "key": "__etc__",
+                "label": "기타",
+                "share": 0.01
+              }
+            ],
+            "varieties": [
+              {
+                "key": "shingo",
+                "label": "신고",
+                "share": 0.934
+              },
+              {
+                "key": "__none__",
+                "label": "품종 미기재",
+                "share": 0.049
+              },
+              {
+                "key": "창조",
+                "label": "창조",
+                "share": 0.015
+              },
+              {
+                "key": "__etc__",
+                "label": "기타",
+                "share": 0.002
+              }
+            ]
+          },
+          "leader": {
+            "code": "220001",
+            "nameKo": "대구북부",
+            "units": [
+              {
+                "key": "15",
+                "label": "15kg",
+                "share": 1
+              }
+            ],
+            "varieties": [
+              {
+                "key": "shingo",
+                "label": "신고",
+                "share": 1
+              }
+            ]
+          }
+        },
+        "gap": {
+          "market": {
+            "code": "220001",
+            "nameKo": "대구북부"
+          },
+          "variety": {
+            "code": "shingo",
+            "nameKo": "신고"
+          },
+          "garakUnitKg": 15,
+          "marketUnitKg": 15,
+          "unitMismatch": false,
+          "basis": "cal",
+          "points": [
+            {
+              "date": "2026-11-25",
+              "garak": 2169,
+              "market": 2500,
+              "gapPct": 15.3,
+              "index": 115.3,
+              "normalIndex": 108
+            },
+            {
+              "date": "2026-11-26",
+              "garak": 2247,
+              "market": 2606,
+              "gapPct": 16,
+              "index": 116,
+              "normalIndex": 106.3
+            },
+            {
+              "date": "2026-11-27",
+              "garak": 2089,
+              "market": 2462,
+              "gapPct": 17.9,
+              "index": 117.9,
+              "normalIndex": 115.7
+            },
+            {
+              "date": "2026-11-28",
+              "garak": 2128,
+              "market": 2566,
+              "gapPct": 20.6,
+              "index": 120.6,
+              "normalIndex": 113.7
+            },
+            {
+              "date": "2026-11-30",
+              "garak": 2484,
+              "market": 2649,
+              "gapPct": 6.6,
+              "index": 106.6,
+              "normalIndex": 108.5
+            },
+            {
+              "date": "2026-12-01",
+              "garak": 2518,
+              "market": 3286,
+              "gapPct": 30.5,
+              "index": 130.5,
+              "normalIndex": 100.5
+            },
+            {
+              "date": "2026-12-02",
+              "garak": 2337,
+              "market": 2461,
+              "gapPct": 5.3,
+              "index": 105.3,
+              "normalIndex": 113.6
+            },
+            {
+              "date": "2026-12-03",
+              "garak": 2405,
+              "market": 3171,
+              "gapPct": 31.9,
+              "index": 131.9,
+              "normalIndex": 112.1
+            },
+            {
+              "date": "2026-12-04",
+              "garak": 2418,
+              "market": 2686,
+              "gapPct": 11.1,
+              "index": 111.1,
+              "normalIndex": 121.8
+            },
+            {
+              "date": "2026-12-05",
+              "garak": 2344,
+              "market": 2896,
+              "gapPct": 23.5,
+              "index": 123.5,
+              "normalIndex": 119.1
+            },
+            {
+              "date": "2026-12-07",
+              "garak": 2794,
+              "market": 2868,
+              "gapPct": 2.6,
+              "index": 102.6,
+              "normalIndex": 106.5
+            },
+            {
+              "date": "2026-12-08",
+              "garak": 2321,
+              "market": 2830,
+              "gapPct": 21.9,
+              "index": 121.9,
+              "normalIndex": 109.2
+            },
+            {
+              "date": "2026-12-09",
+              "garak": 2436,
+              "market": 2621,
+              "gapPct": 7.6,
+              "index": 107.6,
+              "normalIndex": 110.3
+            },
+            {
+              "date": "2026-12-10",
+              "garak": 2702,
+              "market": 2774,
+              "gapPct": 2.7,
+              "index": 102.7,
+              "normalIndex": 115.4
+            },
+            {
+              "date": "2026-12-11",
+              "garak": 2534,
+              "market": 2901,
+              "gapPct": 14.5,
+              "index": 114.5,
+              "normalIndex": 109.6
+            },
+            {
+              "date": "2026-12-12",
+              "garak": 4505,
+              "market": 2550,
+              "gapPct": -43.4,
+              "index": 56.6,
+              "normalIndex": 111.5
+            },
+            {
+              "date": "2026-12-14",
+              "garak": 2910,
+              "market": 2890,
+              "gapPct": -0.7,
+              "index": 99.3,
+              "normalIndex": 111.3
+            },
+            {
+              "date": "2026-12-15",
+              "garak": 2941,
+              "market": 3059,
+              "gapPct": 4,
+              "index": 104,
+              "normalIndex": 101
+            },
+            {
+              "date": "2026-12-16",
+              "garak": 2693,
+              "market": 2730,
+              "gapPct": 1.4,
+              "index": 101.4,
+              "normalIndex": 100.8
+            },
+            {
+              "date": "2026-12-17",
+              "garak": 2771,
+              "market": 2718,
+              "gapPct": -1.9,
+              "index": 98.1,
+              "normalIndex": 113.6
+            },
+            {
+              "date": "2026-12-18",
+              "garak": 2915,
+              "market": 2780,
+              "gapPct": -4.6,
+              "index": 95.4,
+              "normalIndex": 110.6
+            },
+            {
+              "date": "2026-12-19",
+              "garak": 2764,
+              "market": 2376,
+              "gapPct": -14,
+              "index": 86,
+              "normalIndex": 104.2
+            },
+            {
+              "date": "2026-12-21",
+              "garak": 3113,
+              "market": 2816,
+              "gapPct": -9.5,
+              "index": 90.5,
+              "normalIndex": 97.8
+            },
+            {
+              "date": "2026-12-22",
+              "garak": 2797,
+              "market": 2862,
+              "gapPct": 2.3,
+              "index": 102.3,
+              "normalIndex": 103.9
+            },
+            {
+              "date": "2026-12-23",
+              "garak": 2861,
+              "market": 2736,
+              "gapPct": -4.4,
+              "index": 95.6,
+              "normalIndex": 101.8
+            },
+            {
+              "date": "2026-12-24",
+              "garak": 2677,
+              "market": 2809,
+              "gapPct": 4.9,
+              "index": 104.9,
+              "normalIndex": 104.7
+            }
+          ]
+        },
+        "partialMarkets": [
+          "부산반여",
+          "광주각화",
+          "천안",
+          "전주",
+          "안산",
+          "순천",
+          "구미",
+          "정읍"
+        ]
+      },
+      "carried": {
+        "asOf": "2026-12-25",
+        "asOfWeekday": "금",
+        "reason": "THIN",
+        "tons": 0.3
+      }
+    },
+    {
       "itemCode": "grape",
       "nameKo": "포도",
       "leader": {
@@ -6224,7 +11761,7 @@
         "pending": null
       },
       "iconDataUri": null,
-      "rank": 2,
+      "rank": 3,
       "onPoster": true,
       "tradeValue": 233531644,
       "defaultBoxKg": 5,
@@ -12451,7 +17988,7 @@
         "pending": null
       },
       "iconDataUri": null,
-      "rank": 3,
+      "rank": 4,
       "onPoster": true,
       "tradeValue": 91130500,
       "defaultBoxKg": 10,
@@ -13339,20 +18876,20 @@
         "direction": "FLAT",
         "label": "안정",
         "deviationPct": -8.7,
-        "basis": "LOCAL",
-        "basisLabel": "부유 10kg 상 · 자체 산출",
-        "thresholdId": null,
+        "basis": "VARIETY",
+        "basisLabel": "부유 10kg 상 기준",
+        "thresholdId": 686,
         "unit": "원/10kg",
         "price": 32252,
         "priceKey": "GARAK_SANG#V_buyu",
         "band": {
-          "criticalDown": 13069,
-          "alertDown": 20663,
-          "cautionDown": 28257,
-          "stable": 35322,
-          "cautionUp": 44366,
-          "alertUp": 53410,
-          "criticalUp": 62454
+          "criticalDown": 13056,
+          "alertDown": 20655,
+          "cautionDown": 28254,
+          "stable": 35318,
+          "cautionUp": 44418,
+          "alertUp": 53517,
+          "criticalUp": 62617
         },
         "prevStage": {
           "date": "2026-12-25",
@@ -13367,63 +18904,8 @@
           "basisLabel": "공문 대표(부유 10kg) 기준"
         },
         "offSeason": false,
-        "local": {
-          "laneKey": "GARAK_SANG#V_buyu",
-          "laneLabel": "부유 10kg 상",
-          "scope": "VARIETY",
-          "laneName": null,
-          "source": "SANG",
-          "unit": "원/10kg",
-          "yearly": [
-            {
-              "year": 2021,
-              "avg": 40865,
-              "days": 27
-            },
-            {
-              "year": 2022,
-              "avg": 27144,
-              "days": 27
-            },
-            {
-              "year": 2023,
-              "avg": 52933,
-              "days": 25
-            },
-            {
-              "year": 2024,
-              "avg": 31201,
-              "days": 26
-            },
-            {
-              "year": 2025,
-              "avg": 33899,
-              "days": 26
-            }
-          ],
-          "method": "OLYMPIC",
-          "sigma": 9044,
-          "criticalDownRatio": 0.37,
-          "ratioSource": "부서 같은 월 대표 12월 13056/35318"
-        },
-        "streak": {
-          "days": 22,
-          "since": "2026-12-01",
-          "from": null,
-          "capped": false,
-          "scope": "MONTH",
-          "history": [
-            {
-              "stage": "STABLE",
-              "direction": "FLAT",
-              "label": "안정",
-              "from": "2026-12-01",
-              "to": "2026-12-26",
-              "days": 22,
-              "truncated": false
-            }
-          ]
-        }
+        "local": null,
+        "streak": null
       },
       "retail": {
         "kindCode": "00",
@@ -17518,7 +23000,7 @@
         "pending": null
       },
       "iconDataUri": null,
-      "rank": 4,
+      "rank": 5,
       "onPoster": true,
       "tradeValue": 925893533,
       "defaultBoxKg": 5,
@@ -18464,21 +23946,21 @@
         "stage": "STABLE",
         "direction": "FLAT",
         "label": "안정",
-        "deviationPct": -1.8,
-        "basis": "LOCAL",
-        "basisLabel": "온주(조생) 5kg 상 · 자체 산출",
-        "thresholdId": null,
+        "deviationPct": -1.5,
+        "basis": "VARIETY",
+        "basisLabel": "온주(조생) 5kg 상 기준",
+        "thresholdId": 691,
         "unit": "원/5kg",
         "price": 14278,
         "priceKey": "GARAK_SANG#V_josaeng",
         "band": {
-          "criticalDown": 7892,
-          "alertDown": 9760,
-          "cautionDown": 11627,
-          "stable": 14534,
-          "cautionUp": 17695,
-          "alertUp": 20857,
-          "criticalUp": 24018
+          "criticalDown": 7872,
+          "alertDown": 10098,
+          "cautionDown": 12324,
+          "stable": 14499,
+          "cautionUp": 17647,
+          "alertUp": 20794,
+          "criticalUp": 23942
         },
         "prevStage": {
           "date": "2026-12-25",
@@ -18493,121 +23975,8 @@
           "basisLabel": "공문 대표(온주 5kg) 기준"
         },
         "offSeason": false,
-        "local": {
-          "laneKey": "GARAK_SANG#V_josaeng",
-          "laneLabel": "온주(조생) 5kg 상",
-          "scope": "VARIETY",
-          "laneName": null,
-          "source": "SANG",
-          "unit": "원/5kg",
-          "yearly": [
-            {
-              "year": 2021,
-              "avg": 9110,
-              "days": 27
-            },
-            {
-              "year": 2022,
-              "avg": 11444,
-              "days": 27
-            },
-            {
-              "year": 2023,
-              "avg": 15632,
-              "days": 25
-            },
-            {
-              "year": 2024,
-              "avg": 17238,
-              "days": 26
-            },
-            {
-              "year": 2025,
-              "avg": 16526,
-              "days": 26
-            }
-          ],
-          "method": "OLYMPIC",
-          "sigma": 3161,
-          "criticalDownRatio": 0.543,
-          "ratioSource": "부서 같은 월 대표 12월 7872/14499"
-        },
-        "streak": {
-          "days": 12,
-          "since": "2026-12-14",
-          "from": {
-            "stage": "CAUTION",
-            "label": "주의 ↑",
-            "date": "2026-12-11"
-          },
-          "capped": false,
-          "scope": "MONTH",
-          "history": [
-            {
-              "stage": "STABLE",
-              "direction": "FLAT",
-              "label": "안정",
-              "from": "2026-12-01",
-              "to": "2026-12-01",
-              "days": 1,
-              "truncated": false
-            },
-            {
-              "stage": "CAUTION",
-              "direction": "DOWN",
-              "label": "주의 ↓",
-              "from": "2026-12-02",
-              "to": "2026-12-02",
-              "days": 1,
-              "truncated": false
-            },
-            {
-              "stage": "STABLE",
-              "direction": "FLAT",
-              "label": "안정",
-              "from": "2026-12-03",
-              "to": "2026-12-04",
-              "days": 2,
-              "truncated": false
-            },
-            {
-              "stage": "CAUTION",
-              "direction": "DOWN",
-              "label": "주의 ↓",
-              "from": "2026-12-05",
-              "to": "2026-12-09",
-              "days": 4,
-              "truncated": false
-            },
-            {
-              "stage": "STABLE",
-              "direction": "FLAT",
-              "label": "안정",
-              "from": "2026-12-10",
-              "to": "2026-12-10",
-              "days": 1,
-              "truncated": false
-            },
-            {
-              "stage": "CAUTION",
-              "direction": "UP",
-              "label": "주의 ↑",
-              "from": "2026-12-11",
-              "to": "2026-12-11",
-              "days": 1,
-              "truncated": false
-            },
-            {
-              "stage": "STABLE",
-              "direction": "FLAT",
-              "label": "안정",
-              "from": "2026-12-14",
-              "to": "2026-12-26",
-              "days": 12,
-              "truncated": false
-            }
-          ]
-        }
+        "local": null,
+        "streak": null
       },
       "retail": {
         "kindCode": "01",
@@ -22400,7 +27769,7 @@
         "nameKo": "대봉",
         "share": 0.753,
         "sangLaneFound": false,
-        "since": "2026-12-12",
+        "since": "2026-11-26",
         "reason": "COLLAPSE",
         "truncated": false,
         "basisKg": 10,
@@ -22409,7 +27778,7 @@
         "pending": null
       },
       "iconDataUri": null,
-      "rank": 5,
+      "rank": 6,
       "onPoster": true,
       "tradeValue": 74151120,
       "defaultBoxKg": 10,
@@ -27737,8 +33106,8 @@
         "pending": null
       },
       "iconDataUri": null,
-      "rank": 6,
-      "onPoster": true,
+      "rank": 7,
+      "onPoster": false,
       "tradeValue": 16106091,
       "defaultBoxKg": 5,
       "offSeason": false,
@@ -31657,12 +37026,6 @@
   ],
   "omitted": [
     {
-      "itemCode": "pear",
-      "nameKo": "배",
-      "reason": "THIN",
-      "tons": 0
-    },
-    {
       "itemCode": "peach",
       "nameKo": "복숭아",
       "reason": "OFF_SEASON",
@@ -31691,13 +37054,19 @@
       "nameKo": "자두",
       "reason": "EXCLUDED",
       "tons": null
+    },
+    {
+      "itemCode": "kiwi",
+      "nameKo": "참다래(키위)",
+      "reason": "POSTER_CAP",
+      "tons": 4
     }
   ],
   "headlines": {
-    "supply": "참다래(키위) 반입 전일 6.0t → 4.0t(▼33%), 전년 같은 날比 ▲1267% — 그린키위 4.0t(전일 ▼5%)",
+    "supply": "감/곶감 반입 전일 73t → 41t(▼44%), 전년 같은 날比 ▲72% — 대봉 28t(전일 ▼40%)",
     "price": "사과 부사 10kg 91,255원(▲62.2%) 주의↑ 진입 · 전일 안정"
   },
-  "structuralHeadline": "참다래(키위) 반입 전일 6.0t → 4.0t(▼33%), 전년 같은 날比 ▲1267% — 그린키위 4.0t(전일 ▼5%)",
+  "structuralHeadline": "감/곶감 반입 전일 73t → 41t(▼44%), 전년 같은 날比 ▲72% — 대봉 28t(전일 ▼40%)",
   "anchorEvents": [],
   "chuseok": null,
   "edition": "AM",
