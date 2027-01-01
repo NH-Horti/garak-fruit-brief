@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "date": "2027-01-01",
+  "edition": "am",
+  "status": "success",
+  "channel": "kakao",
+  "message_format": "text_stale",
+  "freshness": "STALE",
+  "sent_at_kst": "2027-01-01T12:46:24+09:00",
+  "reason": "2027-01-01 에 data12 시장-level 행 없음"
+}
